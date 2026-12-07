@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Witness and the Stream — Ashtavakra &amp; the Buddha</title>
+<meta name="description" content="An interactive, evidence-labelled comparison of the Ashtavakra Gita and the early teachings of the Buddha, with practices for everyday life.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232b3f7e'/%3E%3Cpath d='M3 20q6-5 13 0t13 0' stroke='%23eaa85c' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,400..600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..650;1,8..60,400..500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<style>
+:root{
+ --paper:#f6f0e2;--paper2:#fdf9ef;--ink:#201c26;--soft:#54505c;--line:#cfc3a6;
+ --sky:#2b3f7e;--skybg:#e4e6f2;--stream:#86470c;--streambg:#f3e2c5;
+ --v:#17603f;--vbg:#dcefe2;--c:#7a4f00;--cbg:#fbeac0;--i:#57379a;--ibg:#ebe2fa;
+ --warn:#8c2f1d;--warnbg:#f8e0d8;--onsky:#fff;
+ --h1:#1f2c60;--h2:#8b7bb0;--h3:#f0c79a;--river1:#b5763a;--river2:#7d4a22;
+ --disp:'Cormorant Garamond',Georgia,serif;--body:'Source Serif 4',Georgia,serif;--deva:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;
+ --r:14px;--shadow:0 1px 2px #0001,0 8px 28px #3a2a1014;
+ color-scheme:light;
+}
+:root[data-theme=dusk]{
+ --paper:#121423;--paper2:#1a1d30;--ink:#ede7d9;--soft:#bcb6c8;--line:#3a3d58;
+ --sky:#b0bdf5;--skybg:#20264a;--stream:#efae63;--streambg:#33261c;
+ --v:#86d6b2;--vbg:#143527;--c:#f2c76a;--cbg:#3a2d0d;--i:#c9b0f8;--ibg:#2c2147;
+ --warn:#ffab96;--warnbg:#3b1d19;--onsky:#121423;
+ --h1:#070914;--h2:#20234a;--h3:#6d4a55;--river1:#6b4226;--river2:#2c1c18;
+ --shadow:0 1px 2px #0006,0 8px 28px #0005;
+ color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 clamp(1.05rem,.98rem + .3vw,1.2rem)/1.65 var(--body);overflow-x:clip;font-variant-numeric:lining-nums;transition:background .4s,color .4s}
+h1,h2,h3,h4,.brand,.ev .when,.odo,.face .num,.tag,.mid b,.pair,legend,th,.moment,.synth,#top .q,.misuse dt,dl.gloss dt{font-size-adjust:.45}
+h1,h2,h3,h4{font-family:var(--disp);font-weight:550;line-height:1.15;margin:0 0 .5em;text-wrap:balance}
+h2{font-size:clamp(2rem,1.4rem + 3vw,3.6rem);letter-spacing:-.015em}
+h3{font-size:clamp(1.35rem,1.15rem + 1vw,1.9rem)}
+h4{font-size:1.1rem;font-weight:700}
+p{margin:0 0 1em;text-wrap:pretty}
+a{color:var(--sky);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--i);outline-offset:3px;border-radius:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+[hidden]{display:none!important}
+svg{display:block;max-width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:8px;top:-60px;background:var(--paper2);padding:10px 14px;z-index:99}
+.skip:focus{top:8px}
+
+/* nav */
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:8px;max-width:1280px;margin:auto;padding:6px 12px}
+.brand{font-family:var(--disp);text-decoration:none;color:var(--ink);white-space:nowrap;min-height:44px;display:flex;align-items:center}
+nav{flex:1;overflow-x:auto;scrollbar-width:none;min-width:0}
+nav ol{list-style:none;display:flex;margin:0;padding:0;gap:2px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 10px;font-size:.88rem;white-space:nowrap;color:var(--soft);text-decoration:none;border-bottom:2px solid transparent}
+nav a[aria-current]{color:var(--ink);border-bottom-color:var(--stream)}
+nav a.life{color:var(--stream);font-weight:600}
+.ibtn{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--paper2);flex:none;font-size:.85rem;padding:0 12px}
+.prog{height:3px;background:linear-gradient(90deg,var(--sky),var(--stream));transform-origin:left;transform:scaleX(0)}
+@media(max-width:640px){.brand .bn{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+
+/* layout */
+section{padding:clamp(64px,10vw,140px) 20px;position:relative}
+.wrap{max-width:1080px;margin:auto}
+.narrow{max-width:680px}
+.kicker{font-size:.9rem;color:var(--stream);margin-bottom:.4rem;font-style:italic}
+.lede{font-size:1.18em;color:var(--soft);max-width:36em}
+.sky{color:var(--sky)}.stream{color:var(--stream)}
+.torana{display:block;width:min(560px,86vw);height:46px;margin:0 auto;color:var(--stream);opacity:.65}
+.card{background:var(--paper2);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.two{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.ag{background:linear-gradient(180deg,var(--skybg),var(--paper2) 75%);border-top:4px solid var(--sky)}
+.bu{background:linear-gradient(180deg,var(--streambg),var(--paper2) 75%);border-top:4px solid var(--stream)}
+.btn{min-height:44px;padding:8px 20px;border-radius:99px;border:1.5px solid var(--ink);background:transparent;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.96)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+details{border-top:1px solid var(--line);margin-top:14px}
+summary{min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;font-style:italic;color:var(--soft);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-style:normal;width:1em}
+details[open]>summary::before{content:"−"}
+details>*:not(summary){font-size:.95rem}
+
+/* evidence */
+.chip{display:inline-flex;align-items:center;justify-content:center;vertical-align:.1em;min-width:1.75em;height:1.75em;margin:0 2px;padding:0 .35em;border-radius:99px;border:1px solid currentColor;font:600 .68rem/1 var(--body);position:relative}
+.chip::after,.ref::after,.term::after{content:"";position:absolute;inset:-12px -4px}
+.chip.V{color:var(--v);background:var(--vbg)}.chip.C{color:var(--c);background:var(--cbg)}.chip.I{color:var(--i);background:var(--ibg)}
+.chip.U{color:var(--warn);background:var(--warnbg);border-style:dashed}
+.ref,.term{position:relative;display:inline;background:none;border:0;padding:0;font:inherit;color:inherit}
+.ref{color:var(--sky);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;white-space:nowrap}
+.term{border-bottom:1.5px dotted var(--stream)}
+#pop{position:absolute;z-index:60;width:min(360px,calc(100vw - 24px));background:var(--paper2);color:var(--ink);border:1px solid var(--ink);border-radius:var(--r);padding:14px 18px 16px;box-shadow:0 18px 50px #0004;font-size:.95rem;line-height:1.55}
+#pop h4{margin:0 48px 6px 0}
+#pop p{margin:.4em 0}
+#pop .x{position:absolute;right:6px;top:6px;border:0;background:none;width:44px;height:44px;font-size:1.3rem}
+.orig{font-style:italic}
+.deva{font-family:var(--deva);font-size:1.15em;line-height:1.8}
+
+/* hero */
+#top{min-height:calc(100svh - 60px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;overflow:hidden;color:#fff;padding-top:40px;background:linear-gradient(180deg,var(--h1),var(--h2) 52%,var(--h3) 66%,var(--river1) 66.2%,var(--river2))}
+#hero{position:absolute;inset:0;width:100%;height:100%}
+#top>.inner{position:relative;max-width:900px;text-shadow:0 1px 3px #000b,0 0 28px #0009}
+#top h1{font-size:clamp(2.8rem,1rem + 8vw,6.4rem);font-weight:400;letter-spacing:-.01em;margin-bottom:.15em}
+#top .sub{font-style:italic;font-size:1.15em;opacity:.95}
+#top .q{font-family:var(--disp);font-size:clamp(1.35rem,1rem + 1.6vw,2.1rem);margin:2.2em auto .6em;max-width:22em;line-height:1.3}
+#top .a{font-size:1.15em}
+.cue{position:relative;margin-top:7vh;color:#fff;display:inline-flex;flex-direction:column;align-items:center;min-height:44px;text-decoration:none;text-shadow:0 1px 4px #000c}
+.cue::after{content:"↓";animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(7px)}}
+
+/* timeline */
+.tl{position:relative;max-width:760px;margin:40px auto 0;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:2px;background:linear-gradient(var(--stream),var(--sky))}
+.ev{position:relative;margin:0 0 18px}
+.ev::before{content:"";position:absolute;left:-31px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--stream)}
+.ev.fuzzy::before{width:18px;height:90px;left:-33px;top:16px;border:0;border-radius:9px;background:var(--c);filter:blur(5px);opacity:.75}
+.ev .when{font-family:var(--disp);font-size:1.25rem;color:var(--stream)}
+.gap{display:flex;align-items:center;justify-content:center;text-align:center;color:var(--soft);font-style:italic;background:repeating-linear-gradient(var(--line) 0 1px,transparent 1px 40px) left/26px 100% no-repeat;margin-left:-34px;padding-left:34px}
+.odo{position:sticky;top:68px;z-index:5;margin:0 auto;width:max-content;max-width:100%;background:var(--paper2);border:1px solid var(--line);border-radius:99px;padding:6px 20px;box-shadow:var(--shadow);font-family:var(--disp);font-variant-numeric:tabular-nums}
+.odo b{font-size:1.5rem;font-weight:500;color:var(--stream)}
+.range{margin-top:34px}
+
+/* delta */
+.deltawrap{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));align-items:start}
+#delta{width:100%;max-width:480px;margin:auto}
+#delta .ch{fill:none;stroke:var(--sky);stroke-width:7;opacity:.4;stroke-linecap:round}
+#delta .flow{fill:none;stroke:var(--paper2);stroke-width:2;stroke-dasharray:2 14;stroke-linecap:round;animation:flow 2.4s linear infinite;pointer-events:none}
+@keyframes flow{to{stroke-dashoffset:-32}}
+#delta .hit{fill:none;stroke:transparent;stroke-width:30;cursor:pointer}
+#delta g[role=button]:hover .ch,#delta g[role=button]:focus-visible .ch,#delta g.on .ch{opacity:1;stroke:var(--stream)}
+#delta g[role=button]:focus-visible .hit{stroke:var(--i);stroke-opacity:.35}
+#delta rect{fill:var(--paper2);stroke:var(--ink);stroke-width:1}
+#delta text{font:15px var(--body);fill:var(--ink);text-anchor:middle}
+#delta text.s{font-size:11.5px;fill:var(--soft)}
+
+/* story */
+.story{list-style:none;margin:30px 0;padding:0;counter-reset:s}
+.story li{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:24px;align-items:center;margin-bottom:26px}
+.story svg{width:100%;border-radius:var(--r);border:1px solid var(--line);background:var(--skybg);color:var(--sky)}
+.story p{margin:0}
+@media(max-width:560px){.story li{grid-template-columns:1fr;gap:10px}.story svg{max-width:260px}}
+
+/* flip cards */
+.flip{perspective:1200px;display:grid}
+.face{grid-area:1/1;display:flex;flex-direction:column;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .7s cubic-bezier(.3,.7,.2,1),visibility .7s}
+.face.back{transform:rotateY(180deg);visibility:hidden}
+.flip.on .face.front{transform:rotateY(-180deg);visibility:hidden}
+.flip.on .face.back{transform:none;visibility:visible}
+.face .btn{margin-top:auto;align-self:flex-start;font-size:.9rem}
+.face .num{font-family:var(--disp);color:var(--stream);margin-bottom:6px}
+.face .deva{margin:6px 0 10px}
+.iast{font-style:italic;font-size:.9rem;color:var(--soft)}
+.tag{font-family:var(--disp);font-size:1.15rem;margin-bottom:.4em}
+
+/* set pieces */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.stage{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:center}
+.stage svg{width:100%;background:var(--streambg);border-radius:var(--r);color:var(--stream);touch-action:manipulation}
+.pk{cursor:pointer;transition:opacity .9s,transform .9s;transform-box:fill-box;transform-origin:center}
+.pk.gone{opacity:0;transform:scale(1.5);pointer-events:none}
+.mv{transition:transform .9s ease,opacity .9s;transform-box:fill-box;transform-origin:center}
+.ringwrap{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:center;margin-top:20px}
+.ring{position:relative;width:min(100%,460px);aspect-ratio:1;margin:auto}
+.ring svg{position:absolute;inset:0;width:100%;height:100%;color:var(--line)}
+.ring button{position:absolute;width:48px;height:48px;margin:-24px;border-radius:50%;border:1.5px solid var(--stream);background:var(--paper2);transition:transform .25s,background .3s,opacity .4s;font-variant-numeric:tabular-nums}
+.ring button.lit{background:var(--streambg);border-width:3px}
+.ring button.now{background:var(--stream);color:var(--paper);transform:scale(1.2)}
+.ring button.cut{opacity:.35;border-style:dashed}
+.ring .mid{position:absolute;inset:27%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;line-height:1.25}
+.mid b{font-family:var(--disp);font-weight:500;font-size:1.2rem}
+.silent{min-height:190px;display:flex;align-items:center;justify-content:center;text-align:center}
+.silent.quiet{animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{box-shadow:0 0 0 14px color-mix(in srgb,var(--stream) 12%,transparent)}}
+
+/* compare */
+.dim{margin-bottom:18px}
+.dim header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:12px}
+.dim h3{margin:0}
+.verdict{font-size:.85rem;font-weight:600;padding:3px 12px;border-radius:99px;border:1.5px solid currentColor;white-space:nowrap}
+.v-o{color:var(--warn)}.v-d{color:var(--sky)}.v-p{color:var(--v)}.v-s{color:var(--c)}
+.split{display:flex;gap:3px;margin-top:12px}
+.split>div{flex:1 1 0;min-width:0;padding:14px;border-radius:10px;transition:flex-grow .5s,opacity .4s}
+.split .l{background:var(--skybg)}.split .r{background:var(--streambg)}
+.split[data-s=ag] .l{flex-grow:3}.split[data-s=ag] .r{opacity:1;flex-grow:0;flex-basis:0;padding:0;overflow:hidden;visibility:hidden}
+.split[data-s=bu] .r{flex-grow:3}.split[data-s=bu] .l{flex-grow:0;flex-basis:0;padding:0;overflow:hidden;visibility:hidden}
+@media(max-width:600px){.split{flex-direction:column}.split>div{flex:none}.split[data-s=ag] .r,.split[data-s=bu] .l{display:none}}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.seg button{min-height:44px;padding:0 16px;border:0;background:var(--paper2);font-size:.9rem}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}
+th{font-family:var(--disp);font-weight:500}
+
+/* false friends */
+.ff button.head{display:block;width:100%;text-align:left;background:none;border:0;padding:0;min-height:60px}
+.pair{display:flex;gap:6px;justify-content:center;font-family:var(--disp);font-size:1.25rem;text-align:center}
+.pair span{flex:1;padding:10px 6px;border-radius:10px;transition:transform .5s}
+.pair span:first-child{background:var(--skybg);color:var(--sky);transform:translateX(4px)}
+.pair span:last-child{background:var(--streambg);color:var(--stream);transform:translateX(-4px)}
+.ff.on .pair span:first-child{transform:translateX(-6px) rotate(-2deg)}
+.ff.on .pair span:last-child{transform:translateX(6px) rotate(2deg)}
+.hint{display:block;text-align:center;font-size:.85rem;color:var(--soft);margin-top:8px}
+
+/* debate */
+.turn{max-width:640px;margin-bottom:16px}
+.turn.bu{margin-left:auto}
+.turn h3{font-size:1.2rem}
+.meter{max-width:340px;margin:auto}
+.meter text{font:13px var(--body);fill:var(--ink)}
+
+/* life */
+#life{background:linear-gradient(180deg,var(--skybg),var(--paper) 340px,var(--paper) 60%,var(--streambg))}
+.picker{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin:26px 0}
+.picker button{min-height:76px;padding:12px;border-radius:var(--r);border:1px solid var(--line);background:var(--paper2);text-align:left;line-height:1.25;transition:transform .2s,border-color .2s}
+.picker button:hover{transform:translateY(-3px)}
+.picker button[aria-pressed=true]{border:2.5px solid var(--stream);background:var(--streambg)}
+.scene>svg{width:100%;height:clamp(180px,34vw,270px);background:var(--skybg);border-radius:var(--r);margin-bottom:18px}
+.moment{font-family:var(--disp);font-size:clamp(1.25rem,1rem + 1vw,1.7rem);line-height:1.4}
+.practice{margin:18px 0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:center}
+.breath{width:150px;height:150px;margin:auto;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle,var(--skybg),var(--streambg));border:1.5px solid var(--stream);font-variant-numeric:tabular-nums;line-height:1.3;transition:transform 4s ease-in-out}
+.breath.in{transform:scale(1.18)}
+.breath.out{transform:scale(.88);transition-duration:6s}
+.trap{border-left:4px solid var(--warn);padding:6px 16px}
+.steps{padding-left:1.2em}
+.steps li{margin-bottom:.5em;transition:opacity .4s}
+.steps.run li{opacity:.55}.steps.run li.now{opacity:1;font-weight:600}
+.misuse{background:var(--warnbg);border:2px dashed var(--warn);border-radius:var(--r);padding:clamp(18px,4vw,34px);margin:60px 0}
+.misuse h3{color:var(--warn)}
+.misuse dl{margin:0}.misuse dt{font-family:var(--disp);font-size:1.15rem;margin-top:16px}.misuse dd{margin:4px 0 0}
+.synth{font-family:var(--disp);font-size:clamp(1.35rem,1rem + 1.5vw,2.1rem);line-height:1.45;text-align:center;max-width:28em;margin:60px auto 20px}
+.care{text-align:center;color:var(--soft);font-style:italic}
+
+/* glossary */
+dl.gloss{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+dl.gloss div{border-top:1px solid var(--line);padding-top:8px}
+dl.gloss dt{font-family:var(--disp);font-size:1.15rem}dl.gloss dd{margin:0;font-size:.95rem}
+.src li{margin-bottom:.6em;overflow-wrap:anywhere}
+footer{padding:40px 20px 70px;text-align:center;color:var(--soft);border-top:1px solid var(--line);font-size:.95rem}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.print-only{display:none}
+
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition-property:opacity,visibility!important;transition-duration:.2s!important}
+ .face,.face.back,.rv,.breath,.pk.gone,.pair span{transform:none!important}
+ .face{opacity:1}.face.back,.flip.on .face.front{opacity:0}.flip.on .face.back{opacity:1}
+ .rv{opacity:1}
+}
+
+@media print{
+ :root,:root[data-theme=dusk]{--paper:#fff;--paper2:#fff;--ink:#000;--soft:#333;--line:#bbb;--sky:#1d2c63;--stream:#6d3806;--skybg:#fff;--streambg:#fff;--v:#145236;--c:#664200;--i:#472b85;--warn:#7c2616;--vbg:#fff;--cbg:#fff;--ibg:#fff;--warnbg:#fff}
+ @page{margin:16mm}
+ body{font-size:10.5pt;background:#fff}
+ .top,.skip,#pop,#chinfo,#silent,.cue,#hero,.torana,button.btn,.seg,.tabs,.picker,.odo,.gap,.ring,.stage svg,.breath,.hint,.noprint,.story svg,.scene>svg,.meter{display:none!important}
+ section{padding:16px 0}
+ #top{min-height:0;background:none;color:#000;padding:30px 0}
+ #top>.inner{text-shadow:none}
+ #life{background:none}
+ h2{break-before:page;font-size:22pt}
+ h3,h4{break-after:avoid}
+ .card,.misuse,tr,li{break-inside:avoid}
+ .card{box-shadow:none;padding:10px}
+ .scene,[data-print]{display:block!important}
+ .scene[hidden],.pane[hidden],.turn[hidden],[data-print][hidden]{display:block!important}
+ .flip{display:block}
+ .face,.face.back,.flip.on .face{transform:none!important;visibility:visible!important;opacity:1!important;border:0;padding:4px 0}
+ .face.back{border-bottom:1px solid #bbb;padding-bottom:12px}
+ .print-only{display:block}
+ .rv{opacity:1;transform:none}
+ .split{display:flex!important}.split>div{flex:1!important;visibility:visible!important;padding:6px!important;display:block!important}
+ .story li{display:block}
+ .stage{display:block}
+ .grid,.two,.deltawrap{display:block}.grid>*,.two>*{margin-bottom:10px}
+ .chip{background:none}
+ .ref,.term{color:inherit;text-decoration:none;border:0}
+ .src a::after{content:" <" attr(href) ">";font-size:8.5pt}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#meeting">Skip to content</a>
+<header class="top">
+ <div class="bar">
+  <a class="brand" href="#top" ><span aria-hidden="true">◐</span>&nbsp;<span class="bn">Witness &amp; Stream</span></a>
+  <nav aria-label="Chapters"><ol id="nav"></ol></nav>
+  <button class="ibtn" id="theme" type="button">Dusk</button>
+ </div>
+ <div class="prog" id="prog"></div>
+</header>
+
+<main>
+<section id="top" aria-labelledby="title">
+ <canvas id="hero" aria-hidden="true"></canvas>
+ <div class="inner">
+  <h1 id="title">The Witness and the Stream</h1>
+  <p class="sub">Ashtavakra &amp; the Buddha: a conversation that never happened.</p>
+  <p class="q">Would the Buddha have approved of the Ashtavakra Gita?</p>
+  <p class="a">Same exit from the burning house. Different maps of the house.</p>
+ </div>
+ <a class="cue" href="#meeting">Scroll to begin</a>
+ <a class="cue noprint" id="resume" hidden></a>
+</section>
+
+<section id="meeting" aria-labelledby="h-meet">
+ <div class="wrap narrow">
+  <p class="kicker">1 · The meeting that never happened</p>
+  <h2 id="h-meet">Thirteen centuries apart</h2>
+  <p class="lede">The Buddha lived around the 5th century BCE. The Ashtavakra of the epics is a figure of legend. The <em>Ashtavakra Gita</em> is a much later book, most likely from the 8th to 14th century CE. {V|date}{C|date}</p>
+  <p>Letters mark the strength of each claim: {V|} checked against a source, {C|} scholars disagree, {I|} our reasoning. Tap any of them.</p>
+ </div>
+ <div class="odo noprint" aria-hidden="true"><b id="yr">800 BCE</b> · <span id="since">before the Buddha</span></div>
+ <div class="tl" id="tl"></div>
+ <div class="wrap narrow range">
+  <div class="card">
+   <h3>Why the gap matters</h3>
+   <p>If the Gita is late, some of what <em>sounds</em> Buddhist in it may be Buddhist ideas that travelled into ((advaita|Advaita)) through Gauḍapāda and came back in Vedāntic clothes. {I|delta}</p>
+   <details><summary>Go deeper: how old is the Ashtavakra Gita?</summary>
+    <p>It has about 298 verses in 20 chapters, and its date is disputed. {C|date}</p>
+    <ul>
+     <li><b>J. L. Brockington:</b> 8th century CE, by a follower of Śaṅkara, or 14th century.</li>
+     <li><b>Radhakamal Mukerjee:</b> after the Bhagavad Gītā, which would place it before the Common Era (Wikipedia reports c. 500–400 BCE). A minority view.</li>
+     <li><b>Swami Shantananda Puri:</b> before Gauḍapāda.</li>
+    </ul>
+   </details>
+  </div>
+ </div>
+</section>
+
+<div class="div"></div>
+
+<section id="rivers" aria-labelledby="h-riv">
+ <div class="wrap">
+  <p class="kicker">2 · Rivers of influence</p>
+  <h2 id="h-riv">Who drank from whom</h2>
+  <p class="lede">Ideas did not stay on one bank. Touch a channel to see the evidence that it flowed.</p>
+  <div class="deltawrap">
+   <svg id="delta" viewBox="0 0 400 610" role="group" aria-label="River delta diagram: Upanishads feed the Buddha and Gauḍapāda; the Buddha feeds Nāgārjuna and Yogācāra, who feed Gauḍapāda; Gauḍapāda feeds Śaṅkara, who feeds the Ashtavakra Gita."></svg>
+   <div>
+    <div class="card" id="chinfo" aria-live="polite"></div>
+    <div class="print-only" id="chprint"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="div"></div>
+
+<section id="ashtavakra" aria-labelledby="h-ash">
+ <div class="wrap">
+  <div class="narrow">
+   <p class="kicker">3 · Meet Ashtavakra · <span class="sky">the sky</span></p>
+   <h2 id="h-ash" class="sky">The boy with eight bends</h2>
+   <p class="lede">Before the book, there is a story. The sage Lomaśa tells it in the Mahābhārata (Vana Parva, chapters 132–134). {V|mbh}</p>
+  </div>
+  <ol class="story" id="story"></ol>
+  <p class="narrow"><small>The epic character and the author of the Gita are not shown to be the same person. The legend cannot be dated. {V|mbh}</small></p>
+
+  <div class="narrow">
+   <h3>The Gita in twelve verses</h3>
+   <p>A teacher speaks straight to King Janaka: <em>you</em> are already free. No rituals, no stages, no techniques, just recognition. Janaka answers in wonder in chapter 2, and chapter 18 paints the liberated sage. {V|ag} Turn a card to read it in plain English.</p>
+  </div>
+  <div class="grid" id="agcards"></div>
+  <details><summary>Go deeper: five more verses</summary><div class="grid" id="agmore"></div></details>
+  <p><small>Sanskrit as printed at shlokam.org; the English is a fresh plain rendering, not a published translation. {V|ag}</small></p>
+ </div>
+</section>
+
+<div class="div"></div>
+
+<section id="buddha" aria-labelledby="h-bud">
+ <div class="wrap">
+  <div class="narrow">
+   <p class="kicker">4 · Meet the Buddha · <span class="stream">the river</span></p>
+   <h2 id="h-bud" class="stream">Everything is flowing</h2>
+   <p class="lede">The early discourses do not ask what you secretly are. They ask what is happening, what it depends on, and what stops the hurt.</p>
+  </div>
+  <h3>Twelve teachings</h3>
+  <div class="grid" id="bucards"></div>
+
+  <h3 style="margin-top:70px">Five heaps, none of them solid</h3>
+  <p class="narrow">A person is five ongoing processes, the ((khandha|aggregates)). In [SN 22.95] the Buddha gives each one a picture. Test them yourself. {V|sn}</p>
+  <div class="tabs" id="aggtabs" role="group" aria-label="Choose an aggregate"></div>
+  <div id="aggs"></div>
+
+  <h3 style="margin-top:70px">The chain: how suffering gets built</h3>
+  <p class="narrow">((paticca|Dependent origination)): when this is there, that arises. [SN 12.2] names twelve links. Touch a link to watch the next one arise. {V|sn}</p>
+  <div class="ringwrap">
+   <div class="ring" id="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="41" fill="none" stroke="currentColor" stroke-width=".8"/></svg><div class="mid" id="ringmid" aria-live="polite"></div></div>
+   <div class="card bu">
+    <div id="ringtext" aria-live="polite"></div>
+    <div class="row noprint">
+     <button class="btn solid" id="ringplay" type="button">Run the chain</button>
+     <button class="btn" id="ringbreak" type="button" aria-pressed="false">Break it at feeling</button>
+    </div>
+    <details><summary>Go deeper: what the sutta says about stopping</summary>
+     <p>[SN 12.2] states the ending from the root: when ignorance fades and ceases, choices cease, and so on down the line. Watching the gap between feeling and craving is a practical way of working with the chain in daily life, not a separate formula in that sutta. {I|sn}</p>
+     <p>[SN 12.15] calls this the middle way between "all exists" and "all does not exist". {V|sn}</p>
+    </details>
+    <ol class="print-only" id="ringlist"></ol>
+   </div>
+  </div>
+
+  <h3 style="margin-top:70px">The silence</h3>
+  <p class="narrow">A wanderer named Vacchagotta asked the question this whole page turns on. Ask it yourself. {V|sn}</p>
+  <div class="narrow">
+   <div class="card silent" id="silent" aria-live="polite"><p>…</p></div>
+   <div class="row noprint" style="margin-top:14px">
+    <button class="btn solid" id="ask" type="button">Ask: “Is there a self?”</button>
+   </div>
+   <div class="card bu" id="ananda" data-print hidden style="margin-top:16px">
+    <h4>Afterwards, Ānanda asks why [SN 44.10]</h4>
+    <p>The Buddha explains, in effect:</p>
+    <ul>
+     <li>Saying “yes” would have sided with those who hold that a self lasts for ever (eternalists).</li>
+     <li>Saying “no” would have sided with those who hold that it is simply destroyed (annihilationists).</li>
+     <li>“Yes” would not have helped the insight that all things are not-self.</li>
+     <li>“No” would have confused Vacchagotta further: “the self I once had is gone.” {V|sn}</li>
+    </ul>
+    <details><summary>Go deeper: the wording</summary><p class="orig">“kiṁ nu kho, bho gotama, atthattā”ti? … bhagavā tuṇhī ahosi.</p><p>Sujato renders the question as whether the self “survives”. The third reason names <span class="orig">sabbe dhammā anattā</span>, “all things are not-self”, so the silence is not a quiet yes.</p></details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="div"></div>
+
+<section id="compare" aria-labelledby="h-cmp">
+ <div class="wrap">
+  <p class="kicker">5 · Side by side</p>
+  <h2 id="h-cmp">One river, two banks</h2>
+  <p class="lede">Ten questions put to both. <span class="sky">Sky on the left</span>, <span class="stream">stream on the right</span>. Lean to either side, or hold both.</p>
+  <div id="dims"></div>
+  <h3 style="margin-top:50px">The whole comparison at a glance</h3>
+  <div class="scroll" tabindex="0" role="region" aria-label="Comparison table"><table id="master"><thead><tr><th scope="col">Question</th><th scope="col">Ashtavakra Gita</th><th scope="col">Early Buddhism</th><th scope="col">Verdict</th></tr></thead><tbody></tbody></table></div>
+ </div>
+</section>
+
+<div class="div"></div>
+
+<section id="friends" aria-labelledby="h-ff">
+ <div class="wrap">
+  <p class="kicker">6 · False friends</p>
+  <h2 id="h-ff">Same word, different world</h2>
+  <p class="lede">These pairs look alike enough to fool careful readers. Tap one and watch it come apart.</p>
+  <div class="grid" id="ffs"></div>
+ </div>
+</section>
+
+<div class="div"></div>
+
+<section id="debate" aria-labelledby="h-deb">
+ <div class="wrap">
+  <div class="narrow">
+   <p class="kicker">7 · The debate</p>
+   <h2 id="h-deb">If they could have met</h2>
+   <p class="lede">A reconstruction, not a record. Everything in this exchange is reasoned inference from the texts. {I|debate}</p>
+   <p><b>He would likely welcome</b> dropping the conceit “I am the doer” (Buddhism calls conceit <em>māna</em>), non-attachment, equanimity, contentment, the virtues of [AG 1.2], and the refusal to find a person’s worth in caste. {I|debate}</p>
+  </div>
+  <div id="turns"></div>
+  <div class="row noprint"><button class="btn solid" id="next" type="button">Hear the reply</button><button class="btn" id="all" type="button">Show the whole debate</button></div>
+
+  <div class="two" style="margin-top:50px;align-items:center">
+   <figure style="margin:0">
+    <svg class="meter" viewBox="0 0 300 180" role="img" aria-label="Confidence meter: the needle rests at moderate, between low and high.">
+     <path d="M30 150A120 120 0 0 1 90 46" fill="none" stroke="var(--line)" stroke-width="18"/>
+     <path d="M90 46A120 120 0 0 1 210 46" fill="none" stroke="var(--c)" stroke-width="18"/>
+     <path d="M210 46A120 120 0 0 1 270 150" fill="none" stroke="var(--line)" stroke-width="18"/>
+     <g id="needle" style="transform-origin:150px 150px;transform:rotate(-80deg);transition:transform 1.6s cubic-bezier(.3,1.3,.4,1)"><path d="M146 150L150 48L154 150Z" fill="var(--ink)"/></g>
+     <circle cx="150" cy="150" r="10" fill="var(--ink)"/>
+     <text x="30" y="174" text-anchor="middle">low</text><text x="150" y="20" text-anchor="middle">moderate</text><text x="270" y="174" text-anchor="middle">high</text>
+    </svg>
+   </figure>
+   <div>
+    <h3>Agreement on the medicine, disagreement on the anatomy</h3>
+    <p>Our confidence is <b>moderate</b>, not high, because the verdict turns on contested readings of ((anatta|anattā)) and of [Ud 8.3] and DN 11. {C|debate}</p>
+   </div>
+  </div>
+  <aside class="card" style="margin-top:40px;border-style:dashed" aria-label="Later Mahāyāna">
+   <h3>Later Mahāyāna is closer… {C|debate}</h3>
+   <p>This is <em>not</em> early Buddhism. Later ideas such as Buddha-nature (<em>tathāgatagarbha</em>) and Dzogchen <em>rigpa</em> sit much closer to the Ashtavakra Gita, though their traditions ground them in emptiness.</p>
+  </aside>
+ </div>
+</section>
+
+<div class="div"></div>
+
+<section id="life" aria-labelledby="h-life">
+ <div class="wrap">
+  <p class="kicker">8 · ★ The heart of it</p>
+  <h2 id="h-life">For your life</h2>
+  <div class="two">
+   <div class="card ag"><h3 class="sky">The sky and the weather</h3><p>You are the sky. Anger, fear and joy are weather passing through. The sky is never stained by a storm.</p><p><b>The move:</b> step back into the sky. [AG 1.4] [AG 1.6]</p></div>
+   <div class="card bu"><h3 class="stream">The river and the boat</h3><p>No sky-owner stands behind the scenes: just currents of feeling and thought, arising from causes.</p><p><b>The move:</b> see the current early, don’t feed it, steer with skill, and practise until steering is natural. [SN 12.2] [MN 107]</p></div>
+  </div>
+  <p style="text-align:center;margin-top:22px;font-size:1.2em"><b>Shared: you are not your passing storm.</b><br>Different: one says <em class="sky">rest as what you are</em>; the other says <em class="stream">understand how it arises, and train</em>. {I|life}</p>
+
+  <h3 style="margin-top:50px">What is happening to you?</h3>
+  <div class="picker" id="picker" role="group" aria-label="Choose a life situation"></div>
+  <div id="scenes"></div>
+
+  <h3 style="margin-top:70px">Two practices, five minutes each</h3>
+  <p class="narrow">No audio, no app. Press begin and let the circle breathe with you, or go step by step at your own pace.</p>
+  <div class="two" id="daily"></div>
+
+  <div class="misuse" role="note" aria-labelledby="h-mis">
+   <h3 id="h-mis">⚠ How these ideas get misused</h3>
+   <dl>
+    <dt>“I’m not the doer, so I’m not responsible.”</dt><dd>[AG 1.2] starts with honesty, kindness and truth. Buddhism makes intention (<em>cetanā</em>) the core of ((kamma|kamma)).</dd>
+    <dt>“Nothing is real, so nothing matters.”</dt><dd>The Buddha rejects “nothing exists” [SN 12.15]. The Gita’s sage is peaceful, not cruel.</dd>
+    <dt>“No self, so I’m worthless.”</dt><dd>Not-self is freedom from a cage, not erasure of dignity. The Buddha refused even “there is no self” [SN 44.10].</dd>
+    <dt>“I’ll meditate my real problems away.”</dt><dd>The raft is for crossing a real river: use counselling, medicine and justice where they are needed.</dd>
+   </dl>
+  </div>
+
+  <blockquote class="synth">The Ashtavakra Gita says: <span class="sky">stop chasing — you are already home.</span> The Buddha says: <span class="stream">see how the chasing is built, and walk out step by step.</span></blockquote>
+  <p class="narrow" style="margin-inline:auto;text-align:center">On the road, the first lifts a weight off your shoulders; the second teaches you to walk. Many people need both: the reminder that they are bigger than their storms, and a path for the days when the storm wins. {I|life}</p>
+  <p class="care">Philosophy complements care; if you’re struggling, talk to someone you trust or a professional.</p>
+ </div>
+</section>
+
+<div class="div"></div>
+
+<section id="sources" aria-labelledby="h-src">
+ <div class="wrap">
+  <p class="kicker">9 · Glossary and sources</p>
+  <h2 id="h-src">Words and wells</h2>
+  <dl class="gloss" id="gloss"></dl>
+  <div class="print-only src"><h3>Notes behind the V, C and I marks</h3><ul id="notes"></ul></div>
+  <div class="two src" style="margin-top:50px">
+   <div><h3>Primary</h3><ul>
+    <li>Ashtavakra Gita, Sanskrit: <a href="https://shlokam.org/text/ashtavakra-gita.htm">shlokam.org</a>; <a href="https://www.wisdomlib.org/hinduism/book/ashtavakra-gita-sanskrit">wisdomlib.org</a>; <a href="https://sarit.indology.info/sarit-pm/astavakragita.tex">SARIT</a>; Nityaswarupananda edition (<a href="https://ambuda.org">ambuda.org</a>)</li>
+    <li>Mahābhārata, Vana Parva 132–134, trans. Ganguli: <a href="https://sacred-texts.com/hin/m03/m03133.htm">sacred-texts.com</a></li>
+    <li>Gauḍapāda, <em>Māṇḍūkya Kārikā</em>, trans. Nikhilananda: <a href="https://www.wisdomlib.org">wisdomlib.org</a></li>
+    <li>Suttas, trans. Sujato (CC0): <span id="suttalinks"></span></li>
+    <li>Thanissaro Bhikkhu, translations and introductions: <a href="https://www.dhammatalks.org">dhammatalks.org</a></li>
+   </ul></div>
+   <div><h3>Secondary</h3><ul>
+    <li>Richard King, <em>Early Advaita Vedānta and Buddhism</em> (SUNY, 1995)</li>
+    <li>Dhivan Thomas Jones, “Upaniṣadic Echoes in the Alagaddūpama Sutta”, <em>JOCBS</em> 19 (2020)</li>
+    <li>Alexander Wynne, “The Historical Authenticity of Early Buddhist Literature”, <em>WZKS</em> (2005)</li>
+    <li>Vidhushekhara Bhattacharya, <em>The Āgamaśāstra of Gauḍapāda</em> (Calcutta, 1943)</li>
+    <li>Peter Harvey, <em>The Selfless Mind</em> (1995)</li>
+    <li>Steven Collins, <em>Selfless Persons</em> (1982)</li>
+    <li>Richard Gombrich, <em>What the Buddha Thought</em> (2009)</li>
+    <li>Thanissaro Bhikkhu, “The Not-Self Strategy”; <em>Selves &amp; Not-self</em></li>
+    <li>J. L. Brockington, <em>The Sanskrit Epics</em> (1998), on the Gita’s date {U|brock}</li>
+    <li>B. R. Ambedkar, <em>The Buddha and His Dhamma</em> (1957)</li>
+    <li>Nyanaponika Thera, <em>The Discourse on the Snake Simile</em> (BPS Wheel 48)</li>
+    <li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Ashtavakra_Gita">Ashtavakra Gita</a>, <a href="https://en.wikipedia.org/wiki/Ashtavakra">Ashtavakra</a>, <a href="https://en.wikipedia.org/wiki/Gaudapada">Gaudapada</a></li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+</main>
+<footer>
+ <p><b>The Witness and the Stream.</b> No trackers, no cookies. Your theme and place are kept only on this device.</p>
+</footer>
+<div id="pop" role="dialog" aria-labelledby="poph" hidden></div>
+<script>
+"use strict";
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const el=(t,a={},h)=>{const e=document.createElement(t);for(const k in a)e.setAttribute(k,a[k]);if(h!=null)e.innerHTML=h;return e};
+const sc=id=>`https://suttacentral.net/${id}/en/sujato`;
+const AGU='https://shlokam.org/text/ashtavakra-gita.htm', WP='https://en.wikipedia.org/wiki/';
+
+/* citations behind each evidence chip: key -> [text, url] */
+const SRC={
+ date:['Wikipedia, “Ashtavakra Gita”: dating by Mukerjee, Brockington and Shantananda Puri.',WP+'Ashtavakra_Gita'],
+ delta:['Richard King, Early Advaita Vedānta and Buddhism (SUNY, 1995); Wikipedia, “Gaudapada”.',WP+'Gaudapada'],
+ mbh:['Mahābhārata, Vana Parva 132–134; story details cross-checked with Wikipedia, “Ashtavakra”.','https://sacred-texts.com/hin/m03/m03133.htm'],
+ ag:['Ashtavakra Gita, Sanskrit text.',AGU],
+ sn:['The discourses named beside the claim, trans. Bhikkhu Sujato, SuttaCentral.','https://suttacentral.net'],
+ debate:['A reconstruction from MN 2, MN 38, MN 22, SN 12.15, SN 22.59, SN 44.10 and Ud 8.3. Scholarly readings: Harvey, Gombrich, Wynne.','https://suttacentral.net'],
+ life:['Our application of the texts to daily life. It is interpretation, not quotation.',null],
+ added:['Written for this site to complete the exercise. It is not in the source texts or the research brief.',null],
+ brock:['We could not confirm that this 1998 book discusses the date. Wikipedia cites Brockington’s 1990 foreword to Byrom’s translation, p. xi, instead.',WP+'Ashtavakra_Gita'],
+ kisa:['The story of Kisā Gotamī and the mustard seed is usually traced to the commentary on the Therīgāthā. We could not confirm that attribution at its source.',WP+'Kisa_Gotami'],
+ bsb:['Wikipedia “Brahma Sutras” confirms that 2.2.18–32 refutes Buddhist theories. We did not confirm which single sutra Śaṅkara aims at Yogācāra.',WP+'Brahma_Sutras']
+};
+const LABEL={V:'Verified',C:'Contested',I:'Inference',U:'Unverified'};
+
+/* verse and sutta popovers: [original line, plain meaning, url] */
+const AG={
+'1.1':['कथं ज्ञानमवाप्नोति कथं मुक्तिर्भविष्यति ।\nवैराग्यं च कथं प्राप्तमेतद् ब्रूहि मम प्रभो ॥','kathaṃ jñānam avāpnoti kathaṃ muktir bhaviṣyati…','Janaka asks: “How is knowledge gained? How will liberation come?” And how is detachment reached?','The frame'],
+'1.2':['मुक्तिमिच्छसि चेत्तात विषयान् विषवत्त्यज ।\nक्षमार्जवदयातोषसत्यं पीयूषवद् भज ॥','muktim icchasi cet tāta viṣayān viṣavat tyaja / kṣamārjava-dayā-toṣa-satyaṃ pīyūṣavad bhaja','If you want freedom, shun sense-objects like poison. Drink forgiveness, honesty, kindness, contentment and truth like nectar.','Ethics at the start'],
+'1.3':['न पृथ्वी न जलं नाग्निर्न वायुर्द्यौर्न वा भवान् ।\nएषां साक्षिणमात्मानं चिद्रूपं विद्धि मुक्तये ॥','…eṣāṃ sākṣiṇam ātmānaṃ cidrūpaṃ viddhi muktaye','You are not earth, water, fire, air or space. To be free, know the Self as their witness, made of consciousness.','The witness'],
+'1.4':['यदि देहं पृथक् कृत्य चिति विश्राम्य तिष्ठसि ।\nअधुनैव सुखी शान्तो बन्धमुक्तो भविष्यसि ॥','yadi dehaṃ pṛthak kṛtya citi viśrāmya tiṣṭhasi / adhunaiva sukhī śānto bandhamukto bhaviṣyasi','If you set the body apart and rest in awareness, right now you will be happy, peaceful, free.','Freedom is now'],
+'1.5':['न त्वं विप्रादिको वर्णो नाश्रमी नाक्षगोचरः ।\nअसङ्गोऽसि निराकारो विश्वसाक्षी सुखी भव ॥','na tvaṃ viprādiko varṇo nāśramī nākṣagocaraḥ / asaṅgo’si nirākāro viśvasākṣī sukhī bhava','You are not a brahmin or any caste, not in any life-stage, not something the senses can grasp. Unattached, formless, witness of all: be happy.','Caste is not what you are'],
+'1.6':['धर्माधर्मौ सुखं दुःखं मानसानि न ते विभो ।\nन कर्तासि न भोक्तासि मुक्त एवासि सर्वदा ॥','dharmādharmau sukhaṃ duḥkhaṃ mānasāni na te vibho / na kartāsi na bhoktāsi mukta evāsi sarvadā','Right and wrong, pleasure and pain belong to the mind, not to you. You are neither doer nor enjoyer; you are always free.','Beyond doer-ship'],
+'1.7':['एको द्रष्टासि सर्वस्य मुक्तप्रायोऽसि सर्वदा ।\nअयमेव हि ते बन्धो द्रष्टारं पश्यसीतरम् ॥','eko draṣṭāsi sarvasya … ayam eva hi te bandho draṣṭāraṃ paśyasītaram','You are the one seer of everything. Your only bondage is seeing the seer as something else.','Bondage is mistaken identity'],
+'1.8':['अहं कर्तेत्यहंमानमहाकृष्णाहिदंशितः ।\nनाहं कर्तेति विश्वासामृतं पीत्वा सुखं चर ॥','ahaṃ kartety ahaṃmāna-mahākṛṣṇāhi-daṃśitaḥ / nāhaṃ karteti viśvāsāmṛtaṃ pītvā sukhaṃ cara','Bitten by the great black snake of “I am the doer”, drink the nectar of trust that “I am not the doer”, and live happily.','The doer-snake'],
+'1.10':['यत्र विश्वमिदं भाति कल्पितं रज्जुसर्पवत् ।\nआनन्दपरमानन्दः स बोधस्त्वं सुखं भव ॥','yatra viśvam idaṃ bhāti kalpitaṃ rajjusarpavat…','You are the awareness in which this world appears, imagined like a snake on a rope.','Rope and snake'],
+'1.11':['मुक्ताभिमानी मुक्तो हि बद्धो बद्धाभिमान्यपि ।\nकिंवदन्तीह सत्येयं या मतिः सा गतिर्भवेत् ॥','muktābhimānī mukto hi baddho baddhābhimāny api / kiṃvadantīha satyeyaṃ yā matiḥ sā gatir bhavet','Who thinks himself free is free; who thinks himself bound is bound. The saying is true: as you think, so you go.','Self-image shapes fate'],
+'1.15':['निःसङ्गो निष्क्रियोऽसि त्वं स्वप्रकाशो निरञ्जनः ।\nअयमेव हि ते बन्धः समाधिमनुतिष्ठसि ॥','niḥsaṅgo niṣkriyo’si tvaṃ svaprakāśo nirañjanaḥ / ayam eva hi te bandhaḥ samādhim anutiṣṭhasi','You are unattached, actionless, self-luminous, spotless. This is your bondage: that you practise samādhi.','Against method'],
+'2.4':['यथा न तोयतो भिन्नास्तरङ्गाः फेनबुद्बुदाः ।\nआत्मनो न तथा भिन्नं विश्वमात्मविनिर्गतम् ॥','yathā na toyato bhinnās taraṅgāḥ phena-budbudāḥ / ātmano na tathā bhinnaṃ viśvam…','As waves, foam and bubbles are not other than water, the world that flows from the Self is not other than the Self.','Ocean and waves'],
+'2.16':['द्वैतमूलमहो दुःखं नान्यत्तस्याऽस्ति भेषजम् ।\nदृश्यमेतन् मृषा सर्वमेकोऽहं चिद्रसोमलः ॥','dvaitamūlam aho duḥkhaṃ… dṛśyam etan mṛṣā sarvam eko’haṃ cidraso’malaḥ','Duality is the root of suffering. All that is seen is false; I am one, pure consciousness.','Cause of suffering'],
+'2.22':['नाहं देहो न मे देहो जीवो नाहमहं हि चित् ।\nअयमेव हि मे बन्ध आसीद्या जीविते स्पृहा ॥','nāhaṃ deho na me deho jīvo nāham ahaṃ hi cit…','I am not the body, the body is not mine; I am not the individual soul, I am consciousness. My bondage was the thirst to live.','Identity'],
+'5.1':['न ते सङ्गोऽस्ति केनापि किं शुद्धस्त्यक्तुमिच्छसि ।\nसङ्घातविलयं कुर्वन्नेवमेव लयं व्रज ॥','na te saṅgo’sti kenāpi kiṃ śuddhas tyaktum icchasi…','You touch nothing at all. Pure as you are, what would you renounce? Dissolve the body-mind bundle and enter stillness.','Nothing to drop'],
+'10.1':['विहाय वैरिणं काममर्थं चानर्थसङ्कुलम् ।\nधर्ममप्येतयोर्हेतुं सर्वत्रानादरं कुरु ॥','vihāya vairiṇaṃ kāmam arthaṃ cānarthasaṅkulam / dharmam apy etayor hetuṃ…','Give up desire, the enemy; wealth, so full of trouble; and even dharma, the cause of both. Be indifferent to everything.','Beyond the three aims'],
+'15.1':['यथातथोपदेशेन कृतार्थः सत्त्वबुद्धिमान् ।\nआजीवमपि जिज्ञासुः परस्तत्र विमुह्यति ॥','yathātathopadeśena kṛtārthaḥ sattvabuddhimān / ājīvam api jijñāsuḥ paras tatra vimuhyati','A clear mind succeeds with any simple instruction; another stays bewildered after a lifetime of asking.','Sudden recognition']
+};
+const SUT={
+'SN 56.11':['sn56.11','yāyaṁ taṇhā ponobbhavikā nandirāgasahagatā…','The origin of suffering is craving.'],
+'SN 22.59':['sn22.59','netaṁ mama, nesohamasmi, na meso attā','“This is not mine, I am not this, this is not my self.”'],
+'SN 22.95':['sn22.95','Pheṇapiṇḍūpamaṁ rūpaṁ, vedanā bubbuḷūpamā; marīcikūpamā saññā, saṅkhārā kadalūpamā; māyūpamañca viññāṇaṁ','Foam, bubble, mirage, banana trunk, magic show.'],
+'MN 38':['mn38','paṭiccasamuppannaṁ viññāṇaṁ … aññatra paccayā natthi viññāṇassa sambhavo','Consciousness is dependently arisen; without a condition it does not come to be.'],
+'MN 2':['mn2','yo me ayaṁ attā vado vedeyyo … nicco dhuvo sassato','Listed as a wrong view: “this self of mine, which speaks and knows… is permanent, everlasting.”'],
+'SN 44.10':['sn44.10','Evaṁ vutte, bhagavā tuṇhī ahosi.','When this was said, the Buddha was silent.'],
+'MN 22':['mn22','Kullūpamaṁ vo, bhikkhave, dhammaṁ desessāmi nittharaṇatthāya, no gahaṇatthāya.','The teaching is like a raft: for crossing over, not for holding on.'],
+'MN 107':['mn107','anupubbasikkhā anupubbakiriyā anupubbapaṭipadā','Gradual training, gradual progress, gradual practice.'],
+'SN 12.2':['sn12.2','vedanāpaccayā taṇhā','With feeling as condition, craving.'],
+'SN 12.15':['sn12.15','‘Sabbamatthī’ti … ayameko anto. ‘Sabbaṁ natthī’ti ayaṁ dutiyo anto.','“All exists” is one extreme; “all does not exist” is the other.'],
+'Ud 8.3':['ud8.3','Atthi, bhikkhave, ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ.','There is an unborn, unbecome, unmade, unconditioned.'],
+'MN 84':['mn84','ime cattāro vaṇṇā samasamā honti','“These four classes are equal.”'],
+'MN 93':['mn93','‘brāhmaṇova seṭṭho vaṇṇo, hīno añño vaṇṇo’','The claim the Buddha takes apart: “only brahmins are the best class.”'],
+'Snp 1.7':['snp1.7','Na jaccā vasalo hoti, na jaccā hoti brāhmaṇo; kammunā vasalo hoti, kammunā hoti brāhmaṇo.','Not by birth is one an outcaste or a brahmin, but by deeds.'],
+'AN 9.7':['an9.7','abhabbo khīṇāsavo bhikkhu sañcicca pāṇaṁ jīvitā voropetuṁ','One whose defilements are ended cannot deliberately take life.'],
+'AN 8.6':['an8.6','Lābho ca, alābho ca, yaso ca, ayaso ca, nindā ca, pasaṁsā ca, sukhañca, dukkhañca.','Gain and loss, fame and disgrace, blame and praise, pleasure and pain.'],
+'AN 5.198':['an5.198','Kālena … saccā … saṇhā … atthasaṁhitā … mettacittena ca bhāsitā','Speech that is timely, true, gentle, beneficial and loving.'],
+'AN 6.55':['an6.55','vīṇāya tantiyo accāyatā','A harp strung too tight (or too loose) will not play.'],
+'DN 13':['dn13','muditāsahagatena cetasā','A heart full of rejoicing, spread in every direction.'],
+'Mv I.11':['pli-tv-kd1','Caratha, bhikkhave, cārikaṁ bahujanahitāya bahujanasukhāya lokānukampāya','Go wandering for the welfare and happiness of the many, out of compassion for the world.'],
+'SN 4.5':['sn4.5','Caratha, bhikkhave, cārikaṁ bahujanahitāya bahujanasukhāya','Wander forth for the welfare and happiness of the many.']
+};
+const sutUrl=k=>k==='Mv I.11'?'https://suttacentral.net/pli-tv-kd1/en/brahmali':sc(SUT[k][0]);
+
+/* glossary: key -> [term, definition, tradition] */
+const G={
+atman:['ātman','The Self; in the Upanishads and Advaita, your deepest reality.','Vedānta'],
+brahman:['Brahman','The one ultimate reality, which Advaita says is not other than the Self.','Vedānta'],
+advaita:['Advaita','“Not two”: the Vedānta school holding that reality is non-dual.','Vedānta'],
+sakshin:['sākṣin (witness)','Awareness that watches body and mind without being touched.','Ashtavakra Gita, Advaita'],
+cit:['cit','Consciousness itself.','Vedānta'],
+samadhi:['samādhi','Deep, gathered concentration; the eighth factor of the Buddhist path.','Both, valued differently'],
+mukti:['mukti / mokṣa','Liberation; in the Gita, recognising you were never bound.','Vedānta'],
+nibbana:['nibbāna','The “blowing out” of greed, hatred and delusion.','Buddhism'],
+anatta:['anattā','Not-self: no process in experience is “me” or “mine”.','Buddhism'],
+anicca:['anicca','Impermanence: whatever arises passes.','Buddhism'],
+dukkha:['dukkha','Suffering, stress, the way things fail to satisfy.','Buddhism'],
+khandha:['khandha (aggregate)','The five processes: form, feeling, perception, formations, consciousness.','Buddhism'],
+vinnana:['viññāṇa','Consciousness, which Buddhism says arises from conditions.','Buddhism'],
+tanha:['taṇhā','Craving, literally thirst.','Buddhism'],
+paticca:['paṭiccasamuppāda','Dependent origination: things arise because of conditions.','Buddhism'],
+sila:['sīla','Ethical conduct.','Both; foundational in Buddhism'],
+sati:['sati','Mindfulness, a trainable quality of keeping something in mind.','Buddhism'],
+jhana:['jhāna','Stages of deep meditative absorption.','Buddhism'],
+kamma:['kamma','Intentional action and what follows from it.','Buddhism (Sanskrit: karma)'],
+maya:['māyā','Illusion or magic show; in Advaita, an appearance on something real.','Mainly Vedānta'],
+ajati:['ajāti','Non-origination: nothing was ever really created.','Gauḍapāda'],
+avyakata:['avyākata','“Undeclared”: questions the Buddha would not answer.','Buddhism'],
+metta:['mettā · muditā · upekkhā','Goodwill; joy in others’ joy; equanimity.','Buddhism'],
+varna:['varṇa / vaṇṇa','Caste or class; literally “colour”.','Both discuss it'],
+bahujana:['bahujana','“The many”: ordinary people at large.','Buddhism']
+};
+
+const TL=[
+ [-800,'c. 800–500 BCE','Early Upanishads','Bṛhadāraṇyaka and Chāndogya teach that the self (((atman|ātman))) is ((brahman|Brahman)). {V|delta}'],
+ [-450,'c. 5th century BCE','The Buddha',`Tradition gives 563–483 BCE. Many modern scholars place his death nearer c. 400 BCE. {C|buddhadate}`],
+ [-250,'c. 250 BCE','Aśoka’s empire','Rock Edict XIII names Greek kings. Wynne (2005) uses such inscriptions to argue that much of the Pali canon is early. {V|wynne}'],
+ [null,'undatable','Ashtavakra, the epic character','The boy with eight bends who out-debates Vandin at King Janaka’s court (Mahābhārata, Vana Parva 132–134). A story, not a date. {V|mbh}'],
+ [200,'2nd–4th century CE','Nāgārjuna, Asaṅga, Vasubandhu','The great Buddhist philosophers of emptiness (Madhyamaka) and mind (Yogācāra). {V|delta}'],
+ [550,'commonly c. 6th century CE','Gauḍapāda','His <em>Māṇḍūkya Kārikā</em> is the earliest surviving systematic Advaita treatise; chapter 4 is thick with Buddhist terms. {V|delta}'],
+ [750,'c. 8th century CE','Śaṅkara','The great teacher of Advaita. {V|delta}'],
+ [850,'8th–14th century CE, disputed','The Ashtavakra Gita','Most likely here, though proposals run from before the Common Era to the 14th century. The smudged marker is honest: nobody knows. {C|date}',1]
+];
+SRC.buddhadate=['Wikipedia, “The Buddha”: traditional and revised dates.',WP+'The_Buddha'];
+SRC.wynne=['Alexander Wynne, “The Historical Authenticity of Early Buddhist Literature”, WZKS (2005).','https://ocbs.org'];
+
+/* delta channels: [id, path, title, label, src, text] */
+const CH=[
+['u-b','M200 52C150 80 96 90 90 130','Upanishads → Buddha','V','sn','The Buddha’s not-self teaching argues against the self-doctrines of his day. [MN 22] mocks the idea “the world is the self; after death I will be permanent”, and Jones (2020) hears echoes of Chāndogya Upaniṣad 8.7–12 there. He also refuted non-Vedic self-doctrines (DN 1, DN 2), so not-self is not only anti-Upanishadic.'],
+['b-n','M90 170C90 200 90 210 90 240','Buddha → Nāgārjuna and Yogācāra','V','delta','Buddhist thought develops its own later schools: Madhyamaka and Yogācāra, 2nd–4th century CE.'],
+['n-g','M90 280C96 330 150 340 190 370','Buddhism → Gauḍapāda','C','delta','Chapter 4 of the Kārikā borrows Buddhist vocabulary: non-arising, the whirling fire-brand, dharmadhātu, conventional truth, even a homage to “the best of bipeds”. The doctrine stays Vedāntic. Scholars disagree on how deep the borrowing goes: Bhattacharya says deep; traditional Advaitins say the terms are borrowed in order to refute. “Crypto-Buddhist” records an old accusation, not a verdict.'],
+['u-g','M225 52C340 100 340 300 220 370','Upanishads → Gauḍapāda','V','delta','Whatever words he borrows, Gauḍapāda comments on an Upanishad, the Māṇḍūkya, and remains a Vedāntin.'],
+['g-s','M200 410C200 430 200 440 200 460','Gauḍapāda → Śaṅkara','V','delta','Śaṅkara keeps Gauḍapāda’s non-duality.'],
+['s-b','M142 480C20 450 14 250 46 170','Śaṅkara pushes back at Buddhism','V','bsb','Śaṅkara refutes Buddhist schools in his commentary on the Brahma Sūtras, II.2.18–32; II.2.28 is usually read as the reply to Yogācāra idealism {U|bsb}.'],
+['s-a','M200 500C200 520 200 525 200 550','Advaita → Ashtavakra Gita','I','ag','The Gita’s vocabulary (witness, pure consciousness, the unmoving, the self-luminous) is mature Advaita. It stands downstream of all of this.']
+];
+const ND=[[200,32,'Upanishads','c. 800–500 BCE'],[90,150,'The Buddha','c. 5th c. BCE'],[90,260,'Nāgārjuna · Yogācāra','2nd–4th c. CE'],[200,390,'Gauḍapāda','c. 6th c. CE'],[200,480,'Śaṅkara','c. 8th c. CE'],[200,570,'Ashtavakra Gita','date disputed']];
+
+/* [ref, title, plain, why, label] */
+const BU=[
+['SN 56.11','Four noble truths','There is suffering; it grows from craving; it can end; there is an eightfold path to its ending.','The core frame.','V'],
+['SN 22.59','Not mine, not I','Body, feeling, perception, formations and consciousness all change. So of each: “this is not mine, I am not this, this is not my self.”','The ((anatta|not-self)) formula.','V'],
+['SN 22.95','Foam and magic','Body is like foam, feeling a bubble, perception a mirage, formations a banana trunk, consciousness a magic trick.','Nothing in the heap has a solid core.','V'],
+['MN 38','The fire and its fuel','The monk Sāti says one consciousness runs on from life to life. The Buddha rebukes him: consciousness arises from conditions, as a fire is named after its fuel.','A direct challenge to a permanent witness.','V'],
+['MN 2','A thicket of views','Among six wrong views: “I perceive self by means of self”, and “this self of mine, the knower, is permanent and everlasting.”','Strikingly close to the Gita’s witness.','V'],
+['MN 22','Snake and raft','Grasp a teaching wrongly and it bites, like a snake held badly. The teaching is a raft: for crossing, not for carrying. Let it go once across.','Method has a use, then an end.','V'],
+['MN 107','A staircase','Training is gradual, like an archer’s or an accountant’s: ethics, guarding the senses, moderation, wakefulness, mindfulness, then ((jhana|jhāna)).','Method, step by step.','V'],
+['SN 12.15','The middle way','“Everything exists” is one extreme, “nothing exists” the other. Between them: things arise from conditions.','A worldview without a fixed essence.','V'],
+['Ud 8.3','The unborn','“There is an unborn, unmade, unconditioned.” Without it there would be no escape from the born and made.','The closest the Buddha comes to “the Absolute”. He does not call it a self.','V'],
+['Snp 1.7','Worth by deeds','Not by birth is anyone an outcaste or a brahmin, but by what they do. See also [MN 84] (spoken by Mahākaccāna after the Buddha’s death) and [MN 93].','A social critique of caste.','V'],
+['AN 9.7','Cannot do harm','A fully freed person is incapable of deliberately killing, stealing, lying, and of acting from favouritism, hostility, stupidity or fear, among other things.','Ethics is never “transcended away”.','V'],
+['Mv I.11','For the many','“Go, for the welfare and happiness of the many (((bahujana|bahujana))), out of compassion for the world.” Also at [SN 4.5].','Compassion and mission, a line that rings for many Bahujan readers.','V']
+];
+
+/* dimensions: [question, ag, buddhism, verdictClass, verdict, label, note] */
+const DIM=[
+['What am I?','The one witness-consciousness, already free. [AG 1.3] [AG 1.7] [AG 2.22]','Five changing processes, none of them “me, mine, my self” [SN 22.59]. He declines both “there is a self” and “there is none” [SN 44.10].','o','Opposed','V','The sharpest split.'],
+['Is consciousness permanent?','Eternal and self-luminous (<em>svaprakāśa</em>). [AG 1.15]','Dependently arisen [MN 38]; like a magic trick [SN 22.95].','o','Opposed','V','One is the ground; the other is something that happens.'],
+['Why do we suffer?','Duality, and taking yourself to be the body and the doer. [AG 2.16] [AG 1.8]','Craving rooted in ignorance. [SN 56.11] [SN 12.2]','p','Partly similar','I','Both say we misperceive; the mechanisms differ.'],
+['What is liberation?','Recognising what you already are, now. [AG 1.4] [AG 15.1]','The ending of craving; the unconditioned. [Ud 8.3]','s','Superficially similar','C','How similar depends on how you read the unborn.'],
+['Do I need a method?','Practice is bondage [AG 1.15], yet “rest in awareness” [AG 1.4] is itself an instruction.','Gradual training [MN 107]; the raft is let go only after crossing [MN 22].','d','Different','V','Both warn against clinging to method. They disagree on whether you need it first. {I|debate}'],
+['Where does ethics fit?','Virtues are nectar for the seeker [AG 1.2]; the sage is beyond dharma and its opposite. [AG 1.6] [AG 10.1]','Ethics is the foundation; the freed one is incapable of wrongdoing. [AN 9.7]','d','Different emphasis','V','It is wrong to call the Gita simply amoral: see verse 1.2.'],
+['Is the world real?','It appears in me like waves in water [AG 2.4] or a snake on a rope [AG 1.10]; “all that is seen is false” [AG 2.16].','Neither “exists” nor “does not exist”: it arises through conditions. [SN 12.15]','d','Different','V',''],
+['What about caste?','“You are not a brahmin or any caste”: your true Self has none. [AG 1.5]','Caste is attacked as a social claim [MN 84] [MN 93] [Snp 1.7]; people of all castes were ordained.','p','Partly similar','V','Both say caste is not ultimate. Only Buddhism argues against it as a social institution. {I|debate}'],
+['What do I owe others?','Individual recognition; the sage is unconcerned with the world’s affairs (chapter 18).','Teach for the welfare of the many. [Mv I.11]','d','Different','I',''],
+['“Not this, not this”','“You are not earth, water…” [AG 1.3]: negation uncovers the Self.','“Not mine, not I, not my self” [SN 22.59]: negation leaves nothing to cling to.','s','Superficially similar','V','The same gesture, opposite results.']
+];
+
+const FF=[
+['witness','mindfulness','The ((sakshin|witness)) is what you <em>are</em>, eternal. ((sati|Mindfulness)) is a mental factor you <em>train</em>, and it arises and passes like everything else. Both say “watch your thoughts”, but one watcher is a Self and the other a skill.','I'],
+['ajāti','ajāta','Gauḍapāda’s ((ajati|ajāti)): nothing was ever really created; Brahman alone is. The <em>ajāta</em> of [Ud 8.3]: the unconditioned, which makes escape possible, and is never called a self.','C'],
+['māyā (Advaita)','magic trick (SN)','In Advaita, an appearance on something real: a snake on a real rope. In [SN 22.95] consciousness is “like a magic trick”: hollow, with no stage claimed behind it.','V'],
+['samādhi (AG)','samādhi (path)','[AG 1.15]: practising it binds you. In Buddhism, right ((samadhi|samādhi)) is the eighth factor of the path.','V'],
+['“not this” (AG)','“not this” (sutta)','The Gita negates the elements to reveal the Self [AG 1.3]. The sutta negates every candidate and installs none [SN 22.59].','V'],
+['mukti','nibbāna','((mukti|Mukti)): recognising an ever-free Self. ((nibbana|Nibbāna)): the blowing out of greed, hatred and delusion.','V'],
+['nitya','dhuva','Some words for nibbāna, such as <em>dhuva</em> (“stable”, among the epithets in SN 43), look Vedāntic. Bhattacharya argues the Buddhist use differs from the Vedāntic <em>nitya</em>, “eternal”.','C']
+];
+
+/* debate: [side, speaker, html] */
+const DEB=[
+['ag','Ashtavakra claims','<p>“You are the one pure witness. Consciousness is eternal. The world is false. Even your practice of samādhi binds you.” [AG 1.3] [AG 1.15] [AG 2.16]</p>'],
+['bu','The Buddha likely asks','<p>Not “there is no self!” First a silence [SN 44.10]. Then, in his usual method [SN 22.59]: “Is consciousness permanent or impermanent? What is impermanent, is it fit to be regarded as ‘this is my self’?”</p><details><summary>Go deeper: his four challenges</summary><ol><li>“The one witness” closely matches the wrong view “this self of mine, the knower” [MN 2].</li><li>“Consciousness is eternal” meets “consciousness is dependently arisen” [MN 38].</li><li>“Practice is bondage”: the raft is dropped <em>after</em> crossing [MN 22]; Nyanaponika warns against throwing it away before using it.</li><li>“The world is false”: the middle way avoids both “all exists” and “all does not” [SN 12.15].</li></ol></details>'],
+['ag','Advaita replies, at its strongest','<ul><li><b>You negated the wrong thing.</b> Not-self rejects only the aggregates and the ego, not the true Self. Some scholars, Gombrich and Wynne in a narrower sense, argue the Buddha never denied a self outright. {C|debate}</li><li><b>Negation needs a negator.</b> Something must witness “this is not my self”, and that witness cannot itself be negated. {I|debate}</li><li><b>He pointed beyond conditions.</b> There is an unborn [Ud 8.3] and a “consciousness without feature” (<em>viññāṇaṃ anidassanaṃ</em>, DN 11 / MN 49), which Peter Harvey reads as objectless consciousness in nibbāna. {C|debate}</li></ul>'],
+['bu','The Buddhist rejoinder','<p>The Buddha never calls the unborn “self”. [Ud 8.3] speaks of release, not identity. The fire simile of [MN 38] teaches no consciousness independent of fuel. And [SN 44.10] shows that calling it “self” would lead to eternalism. {V|sn}{I|debate}</p>']
+];
+
+/* story: [svg inner, text] */
+const man=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="currentColor"><circle r="9"/><path d="M-11 38Q-12 12 0 11T11 38Z"/></g>`;
+const kid=(x,y)=>`<g transform="translate(${x} ${y})" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><circle cx="3" cy="-4" r="7" fill="currentColor"/><path d="M2 6L-5 17L5 27L-2 38M-1 13L-12 18M1 16L13 12M-2 38L-10 50M-1 38L9 49"/></g>`;
+const water=y=>[0,1,2].map(i=>`<path d="M0 ${y+i*12}q25-9 50 0t50 0t50 0t50 0t50 0" fill="none" stroke="currentColor" stroke-width="2" opacity="${.8-i*.2}"/>`).join('');
+const STORY=[
+[man(60,70,1.3)+man(160,76,1.1)+'<circle cx="160" cy="104" r="9" fill="var(--stream)"/><path d="M75 52q35-26 70 2" fill="none" stroke="currentColor" stroke-dasharray="3 6"/>','Before he is born, the child hears his father Kahoḍa reciting the Vedas and corrects a mistake from the womb. The offended father curses him. He is born bent in eight places: <em>aṣṭa-vakra</em>.'],
+[man(70,45,1.2)+man(140,70,1)+water(105),'Needing money, Kahoḍa goes to King Janaka’s court, loses a debate to the scholar Vandin, and is sent under the water. The boy is not told.'],
+['<path d="M60 135V40q40-34 80 0v95" fill="none" stroke="currentColor" stroke-width="6"/>'+man(48,90)+kid(112,80),'When he learns the truth, the boy sets out for the court. A gatekeeper stops him: too young. He argues that age is measured by knowledge, and is let in.'],
+[man(48,72,1.2)+kid(150,72)+'<path d="M100 20v18M82 28l8 12M118 28l-8 12" stroke="var(--stream)" stroke-width="3"/>','Verse for verse, on the numbers one to thirteen, he and Vandin duel. At thirteen Vandin can finish only half a verse. The boy completes it, and wins.'],
+[water(96)+man(70,56,1.1)+'<g transform="translate(135 50)" fill="currentColor"><circle r="9"/><path d="M-9 44V13q9-6 18 0v31Z"/></g><circle cx="168" cy="30" r="14" fill="var(--stream)"/>','The submerged scholars, his father among them, come back. On the way home he bathes in the river Samaṅgā and rises with a straight body. What won the day was neither his age nor his shape, but what he understood. {I|life}']
+];
+
+/* aggregates: [name, image, text, button, svg] */
+let foam='';for(let i=0;i<70;i++){const a=i*2.39996,r=Math.sqrt(i)*9.6;foam+=`<circle class="pk" cx="${(150+Math.cos(a)*r*1.25).toFixed(0)}" cy="${(105+Math.sin(a)*r*.8).toFixed(0)}" r="${6+i*7%9}" fill="var(--paper2)" fill-opacity=".8" stroke="currentColor"/>`}
+const leaf=[[92,0],[74,1],[56,2],[40,3],[26,4],[13,5]].map(([w,i])=>`<rect class="mv layer" x="${150-w/2}" y="${30+i*3}" width="${w}" height="${165-i*3}" rx="${w/4}" fill="${i%2?'var(--streambg)':'var(--paper2)'}" stroke="currentColor" stroke-width="2"/>`).join('');
+const AGG=[
+['Form (body)','a lump of foam','It looks like one thing. Press it and it is mostly gaps.','Poke the foam',foam],
+['Feeling','a bubble','Pleasant, painful or neutral: it swells on contact and is gone.','Pop it','<g class="mv" id="bub"><circle cx="150" cy="105" r="62" fill="var(--paper2)" fill-opacity=".5" stroke="currentColor" stroke-width="2"/><path d="M112 85q10-24 34-30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></g><path d="M30 185q120-18 240 0" fill="none" stroke="currentColor"/>'],
+['Perception','a mirage','The mind names what it thinks it sees. Walk up to check.','Walk closer','<path d="M0 100H300" stroke="currentColor"/><circle cx="230" cy="45" r="20" fill="currentColor" opacity=".4"/><g class="mv" id="mir" fill="none" stroke="currentColor" stroke-width="3"><path d="M105 108q15-6 30 0t30 0t30 0M118 118q15-6 30 0t30 0"/></g><path d="M40 210L140 100M260 210L160 100" stroke="currentColor" opacity=".5"/>'],
+['Formations (choices)','a banana trunk','Habits and intentions feel like the real “me”. Peel for the heartwood.','Peel a layer',leaf],
+['Consciousness','a magic trick','It seems to be a solid someone, watching. Look closely at how it is done.','Look closely','<path d="M70 200L100 140h100l30 60Z" fill="none" stroke="currentColor" stroke-width="2"/><g class="mv" id="mag1"><circle cx="150" cy="80" r="34" fill="currentColor"/><path d="M150 20v18M150 122v16M90 80h18M192 80h18M108 38l12 12M180 110l12 12M192 38l-12 12M120 110l-12 12" stroke="currentColor" stroke-width="3"/></g><g class="mv" id="mag2" style="opacity:0" fill="none" stroke="currentColor"><path d="M120 140L150 46M180 140L150 46" stroke-dasharray="4 5"/><circle cx="150" cy="46" r="6"/></g>']
+];
+
+/* links: [pali, english, gloss] */
+const LK=[
+['avijjā','Ignorance','Not knowing suffering, its origin, its end and the way there.'],
+['saṅkhārā','Choices','Intentional doings of body, speech and mind.'],
+['viññāṇa','Consciousness','Knowing through eye, ear, nose, tongue, body and mind.'],
+['nāmarūpa','Name and form','The mental functions together with the physical body.'],
+['saḷāyatana','Six sense fields','Eye, ear, nose, tongue, body and mind.'],
+['phassa','Contact','A sense meets its object.'],
+['vedanā','Feeling','The pleasant, painful or neutral tone of that meeting.'],
+['taṇhā','Craving','Thirst for sights, sounds, smells, tastes, touches, ideas.'],
+['upādāna','Grasping','Holding on: to pleasures, views, rituals, theories of self.'],
+['bhava','Continued existence','Becoming: the momentum that carries on.'],
+['jāti','Rebirth','Birth and the arising of the aggregates.'],
+['jarāmaraṇa','Old age and death','And with them sorrow, pain and distress.']
+];
+
+/* scene: [name, art, moment, ag, bu, practice, seconds, trap, flags] flags: P=practice added, T=trap added */
+const LIFE=[
+['Road rage','road','A bike cuts you off. Your face is hot, your hand is on the horn.','“This anger is weather in the mind; I am the sky watching it.” [AG 1.6] Feel the shift from <em>being</em> angry to <em>seeing</em> anger.','Notice the chain: contact, unpleasant feeling, craving for it to stop, anger. Catch it at <em>feeling</em>, before it becomes craving [SN 12.2]. Name it: “unpleasant feeling, arising… passing.”','Three slow breaths. Silently label it “feeling”. Then relax your jaw.',60,'Using “I’m just the witness” to bottle things up, and exploding later.',''],
+['Online criticism','phone','A nasty comment appears under your post. You are already composing the reply.','Praise and blame belong to the body-mind, not to you [AG 1.6]. The rope was never a snake [AG 1.10].','Praise and blame are among the eight worldly conditions that keep turning [AN 8.6]. Ask: is any of it true? Learn from that part, drop the rest.','Write the comment down. Beside it write: “not mine, not I, not my self.”',60,'“Nothing touches me” hardening into arrogance, or refusing fair feedback.',''],
+['Failure','crop','The exam, the business, or a crop lost to unseasonal rain.','The doer-snake [AG 1.8]: you did the work, and results come from countless causes. Drop the bite of “I failed, therefore I <em>am</em> a failure.”','Results arise from many conditions. Look into the ones you can change, and drop the self-blame story.','List five conditions behind the outcome. Circle the ones within your control. Plan one step.',60,'“I’m not the doer” as an excuse to stop trying. [AG 1.2] still asks for honesty; the Buddha asks for right effort.',''],
+['Envy','compare','A neighbour’s new tractor. An old classmate’s shining Instagram life.','You are already complete: the wave is already water [AG 2.4]. There is nothing to add.','Envy is craving plus conceit (“I am less”). Cultivate ((metta|muditā)), joy in another’s joy [DN 13].','Say one sincere “good for them”, and notice the body soften.',60,'Saying “I am already complete” while quietly keeping score.','T'],
+['Anxiety','clock','The job, the loan, the health report that has not arrived.','Freedom is <em>now</em> (<em>adhunaiva</em>) [AG 1.4]. The feared future is imagined, a snake on a rope.','Everything in you is changing anyway. Worry is a formation, a banana trunk with no core [SN 22.95]. Act on what can be acted on today.','Name 5 things you see, 4 you can touch, 3 you hear, 2 you smell, 1 you taste. Then do one concrete thing.',60,'If anxiety is severe or persistent, talk to a doctor or counsellor. Philosophy complements care; it does not replace it.',''],
+['Grief','lamp','Someone you love has died. The house is full and empty at once.','The deepest you is not born and does not die. Some find great comfort here.','All that arises passes. Grief is love meeting impermanence. Let it come; community and ritual help. In a much-loved story the Buddha helps Kisā Gotamī see that no household is untouched by death {U|kisa}.','Sit with one memory of them. Let whatever comes, come. If you can, tell one person about it today.',60,'Spiritual bypassing: “death is an illusion, so don’t cry.” Both traditions meet the grieving with compassion. Never shame tears.','P'],
+['Phone habit','scroll','You picked up the phone to check the time. Forty minutes ago.','Notice the craving arise in you, the unmoved sky, and do not follow it.','Train gradually [MN 107]: restraint first, then mindfulness, a step at a time. Change the conditions: charge the phone outside the bedroom. Here the gradual method is often more practical than “you’re already free”. {I|life}','Urge surfing: watch the urge rise, peak and fall for 90 seconds without acting on it.',90,'Taking one lapse as proof you are hopeless, or trusting insight alone and changing nothing around you.','T'],
+['Family conflict','home','The same argument, at the same table, in the same tone.','The other person is the same consciousness in another wave [AG 2.4]. Hostility is wave hitting wave.','Right speech is timely, true, gentle, beneficial and loving [AN 5.198]. Wish them well (((metta|mettā))) before you begin.','Before speaking, ask: Is it true? Is it kind? Is this the time?',60,'Using “we are all one” to skip an apology, or to put up with harm.','T'],
+['Caste humiliation','dignity','A remark, a separate glass, a door that closes when your surname is heard.','“You are not a brahmin or any caste” [AG 1.5]. Your inner dignity cannot be touched. This is real inner freedom.','The Buddha goes further: deeds, not birth, decide worth [Snp 1.7]. Caste claims can be refuted in public [MN 84] [MN 93], and the Sangha admitted all castes. Take both: inner dignity <em>and</em> work to change unjust structures, as Ambedkar reads the Buddha in <em>The Buddha and His Dhamma</em>.','Breathe, and say: “No birth decides my worth.” Then name one outward step: someone to tell, something to record, a group to stand with.',60,'“It’s all illusion”, used to tell the oppressed to accept injustice. Neither text, read honestly, demands that.','P'],
+['Burnout','work','Farmer, nurse, teacher, parent: the work never ends and you are running on empty.','Act without the burden of being the doer [AG 1.6] [AG 1.8]. Effort happens; you need not carry it as “my heavy load”.','Find the middle way between straining and slackness, like a harp string neither too tight nor too loose [AN 6.55]. Balance compassion with equanimity.','At day’s end: “I did what was mine to do; results are conditioned.” Then rest.',60,'Calling exhaustion “detachment”. Numbness is not equanimity, and an overloaded system also needs fixing.','T']
+];
+
+const DAILY=[
+['ag','The Sky practice','from [AG 1.4]',['Sit comfortably. Nothing to achieve.','Notice sounds appearing.','Notice sensations in the body appearing.','Notice thoughts appearing.','Ask gently: “What is aware of these?”','Rest as that, without effort.'],'The Gita would say: don’t even make this a practice [AG 1.15]. Hold that paradox lightly.'],
+['bu','The Stream practice','from [SN 22.59] and [SN 22.95]',['Sit comfortably and pick one sensation.','Watch it arise, change, and pass.','Say inwardly: “not mine, not I, not my self.”','Now do the same with a thought.','Now do the same with the sense of “the one who notices”.','Sit for a moment with what is left of the hurry.'],'Notice the last step: here the watcher is watched too. That is exactly where the two paths part.']
+];
+</script>
+<script>
+"use strict";
+const store={get(k,d){try{const v=localStorage.getItem('wts.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('wts.'+k,JSON.stringify(v))}catch(e){}}};
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+
+/* theme */
+const tbtn=$('#theme');
+function setTheme(t,save){document.documentElement.dataset.theme=t;tbtn.textContent=t==='dusk'?'Dawn':'Dusk';tbtn.setAttribute('aria-label','Switch to '+tbtn.textContent+' theme');if(save)store.set('theme',t)}
+const dark=matchMedia('(prefers-color-scheme: dark)');
+setTheme(store.get('theme')||(dark.matches?'dusk':'dawn'));
+dark.addEventListener('change',e=>{if(!store.get('theme'))setTheme(e.matches?'dusk':'dawn')});
+tbtn.onclick=()=>setTheme(document.documentElement.dataset.theme==='dusk'?'dawn':'dusk',true);
+
+/* nav */
+const CHAPS=[['meeting','Meeting'],['rivers','Rivers'],['ashtavakra','Ashtavakra'],['buddha','Buddha'],['compare','Side by side'],['friends','False friends'],['debate','Debate'],['life','★ For your life'],['sources','Sources']];
+CHAPS.forEach(([id,n])=>$('#nav').appendChild(el('li',{},`<a href="#${id}"${id==='life'?' class="life"':''}>${n}</a>`)));
+
+/* torana dividers: three architraves with volute ends */
+$$('.div').forEach(d=>{d.innerHTML='<svg class="torana" viewBox="0 0 560 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">'+[8,22,36].map(y=>`<path d="M40 ${y}Q280 ${y-7} 520 ${y}M40 ${y}c-18 0-18 12-6 11s6-9 0-6M520 ${y}c18 0 18 12 6 11s-6-9 0-6"/>`).join('')+[120,200,280,360,440].map(x=>`<path d="M${x} 6v28"/><circle cx="${x}" cy="15" r="3"/>`).join('')+'</svg>'});
+
+/* timeline */
+(()=>{const tl=$('#tl');let prev=null;TL.forEach(([y,when,title,text,fz])=>{
+ if(y!=null&&prev!=null){const g=y-prev;tl.appendChild(el('div',{class:'gap','aria-hidden':'true',style:`height:${Math.max(30,g*.7)|0}px`},g>250?`${g>400?'about ':''}${Math.round(g/50)*50} years pass`:''))}
+ const e=el('article',{class:'ev card rv'+(fz?' fuzzy':'')},`<div class="when">${when}</div><h3>${title}</h3><p style="margin:0">${text}</p>`);
+ if(y!=null){e.dataset.y=y;prev=y}tl.appendChild(e)})})();
+function odo(){const evs=$$('.ev[data-y]'),mid=innerHeight*.5;let y=+evs[0].dataset.y;
+ for(let i=0;i<evs.length;i++){const t=evs[i].getBoundingClientRect().top;if(t>mid)break;
+  const n=evs[i+1];y=+evs[i].dataset.y;if(n){const nt=n.getBoundingClientRect().top;y+=(+n.dataset.y-y)*Math.min(1,Math.max(0,(mid-t)/(nt-t)))}}
+ y=Math.round(y/10)*10;$('#yr').textContent=y<0?`${-y} BCE`:`${y||1} CE`;
+ const d=y+450;$('#since').textContent=d<0?'before the Buddha':d===0?'the Buddha':`${d} years after the Buddha`}
+
+/* delta */
+(()=>{const s=$('#delta');let h='';
+ CH.forEach((c,i)=>{h+=`<g role="button" tabindex="0" data-i="${i}" aria-label="${c[2]}"><path class="ch" d="${c[1]}"${c[0]==='s-b'?' stroke-dasharray="3 12"':''}/><path class="flow" d="${c[1]}"/><path class="hit" d="${c[1]}"/></g>`});
+ ND.forEach(([x,y,n,d])=>{const w=n.length>16?166:136;h+=`<g><rect x="${x-w/2}" y="${y-22}" width="${w}" height="44" rx="12"/><text x="${x}" y="${y-2}">${n}</text><text class="s" x="${x}" y="${y+14}">${d}</text></g>`});
+ s.innerHTML=h;
+ const show=i=>{const c=CH[i];$$('g[role=button]',s).forEach(g=>g.classList.toggle('on',+g.dataset.i===i));const b=$('#chinfo');b.innerHTML=`<h3>${c[2]} {${c[3]}|${c[4]}}</h3><p>${c[5]}</p>`;enrich(b)};
+ $$('g[role=button]',s).forEach(g=>{const i=+g.dataset.i;g.onclick=g.onfocus=g.onmouseenter=()=>show(i);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i)}}});
+ CH.forEach(c=>$('#chprint').appendChild(el('div',{},`<h4>${c[2]} {${c[3]}|${c[4]}}</h4><p>${c[5]}</p>`)));
+ window.initDelta=()=>show(0)})();
+
+/* story */
+STORY.forEach(([art,t],i)=>$('#story').appendChild(el('li',{class:'rv'},`<svg viewBox="0 0 200 140" role="img" aria-label="Illustration for part ${i+1} of the story">${art}</svg><p>${t}</p>`)));
+
+/* flip cards */
+function card(cls,front,back,name){
+ const c=el('article',{class:'flip','aria-label':name});
+ c.innerHTML=`<div class="face front card ${cls}">${front}<button class="btn" type="button" aria-label="Turn over: ${name}">Turn over ↻</button></div><div class="face back card ${cls}">${back}<button class="btn" type="button" aria-label="Turn back: ${name}">Turn back ↺</button></div>`;
+ const [a,b]=$$(':scope>.face>.btn',c);
+ a.onclick=()=>{c.classList.add('on');setTimeout(()=>b.focus({preventScroll:true}),still.matches?220:380)};
+ b.onclick=()=>{c.classList.remove('on');setTimeout(()=>a.focus({preventScroll:true}),still.matches?220:380)};
+ return c}
+const MAIN=['1.2','1.3','1.4','1.5','1.6','1.7','1.8','1.10','1.15','2.4','2.16','15.1'];
+Object.keys(AG).forEach(k=>{const [d,i,en,idea]=AG[k];
+ $(MAIN.includes(k)?'#agcards':'#agmore').appendChild(card('ag',
+  `<div class="num">AG ${k}</div><p class="deva" lang="sa">${d.replace(/\n/g,'<br>')}</p>`,
+  `<div class="num">[AG ${k}]</div><div class="tag">${idea}</div><p>${en}</p><p class="iast" lang="sa-Latn">${i}</p>`,'verse '+k))});
+BU.forEach(([r,t,p,w,l])=>{const k=SUT[r];$('#bucards').appendChild(card('bu',
+ `<div class="num">${r}</div><h4 class="tag">${t}</h4><p class="orig" lang="pi">${k[1]}</p>`,
+ `<div class="num">[${r}] {${l}|sn}</div><p>${p}</p><p><b>Why it matters:</b> ${w}</p>`,r))});
+
+/* aggregates */
+AGG.forEach(([n,img,text,act,art],i)=>{
+ const tab=el('button',{type:'button',class:'btn','aria-pressed':!i},n);
+ const p=el('div',{class:'pane stage'},`<svg viewBox="0 0 300 210" role="img" aria-label="${n}: ${img}">${art}</svg><div><h4>${n} is like ${img}</h4><p>${text}</p><p class="out" aria-live="polite"></p><div class="row noprint"><button class="btn solid" type="button">${act}</button><button class="btn" type="button">Again</button></div></div>`);
+ p.hidden=!!i;let k=0;
+ const out=$('.out',p),[go,re]=$$('button',p),done='<em>Examined closely, it appears empty, hollow, without a core.</em>';
+ const step=target=>{
+  if(i===0){const left=$$('.pk:not(.gone)',p);if(target&&target.classList.contains('pk'))target.classList.add('gone');
+   const rest=$$('.pk:not(.gone)',p);for(let j=0;j<14&&rest.length;j++)rest.splice(Math.random()*rest.length|0,1)[0].classList.add('gone');
+   if(left.length<=15)out.innerHTML=done}
+  if(i===1){$('#bub',p).style.cssText='transform:scale(1.5);opacity:0';out.innerHTML='Gone. '+done}
+  if(i===2){k=Math.min(k+1,4);$('#mir',p).style.cssText=`transform:translateY(${-k*5}px) scale(${1-k*.18});opacity:${1-k*.25}`;out.innerHTML=k<4?'The water is still over there…':done}
+  if(i===3){const L=$$('.layer',p);if(k<L.length){L[k].style.cssText=`transform:translate(${(k%2?1:-1)*(95+k*5)}px,18px) rotate(${(k%2?1:-1)*24}deg);opacity:.25`;k++}out.innerHTML=k<L.length?`${k} peeled. Still looking for the middle…`:'No core. '+done}
+  if(i===4){$('#mag1',p).style.cssText='opacity:.12';$('#mag2',p).style.opacity=1;out.innerHTML='You can see the strings. '+done}
+ };
+ go.onclick=()=>step();
+ re.onclick=()=>{k=0;out.textContent='';$$('.mv',p).forEach(e=>e.style.cssText=e.id==='mag2'?'opacity:0':'');$$('.pk',p).forEach(e=>e.classList.remove('gone'))};
+ $('svg',p).onclick=e=>step(e.target);
+ tab.onclick=()=>{$$('#aggs>.pane').forEach(x=>x.hidden=x!==p);$$('#aggtabs button').forEach(x=>x.setAttribute('aria-pressed',x===tab))};
+ $('#aggtabs').appendChild(tab);$('#aggs').appendChild(p)});
+
+/* ring */
+(()=>{const ring=$('#ring'),mid=$('#ringmid'),txt=$('#ringtext'),brk=$('#ringbreak'),play=$('#ringplay');let broken=false,timer=null,cur=0;
+ const btns=LK.map(([pl,en],i)=>{const a=(i/12)*Math.PI*2-Math.PI/2,b=el('button',{type:'button',style:`left:${50+41*Math.cos(a)}%;top:${50+41*Math.sin(a)}%`,'aria-label':`Link ${i+1}: ${en}`},i+1);ring.appendChild(b);b.onclick=()=>{stop();show(i)};return b});
+ function show(i){if(broken&&i>6)i=6;cur=i;const [pl,en,g]=LK[i];
+  btns.forEach((b,j)=>{b.classList.toggle('lit',j<=i);b.classList.toggle('now',j===i);b.classList.toggle('cut',broken&&j>6)});
+  mid.innerHTML=`<b>${en}</b><em>${pl}</em>`;
+  txt.innerHTML=broken&&i===6?`<h4>Feeling, and a gap</h4><p>Something unpleasant is felt. This time it is noticed as just feeling: arising, passing. Craving is not fed, so the grasping and becoming that would follow have nothing to stand on. {I|life}</p>`
+   :`<h4>${i+1}. ${en} <em>(${pl})</em></h4><p>${g}</p><p>${i<11?`With this as condition, there arises: <b>${LK[i+1][1].toLowerCase()}</b>.`:'That is how the whole mass of suffering originates.'}</p>`;
+  enrich(txt)}
+ function stop(){clearInterval(timer);timer=null;play.textContent='Run the chain'}
+ play.onclick=()=>{if(timer)return stop();let i=0;show(0);play.textContent='Pause';timer=setInterval(()=>{if(++i>(broken?6:11))return stop();show(i)},1500)};
+ brk.onclick=()=>{stop();broken=!broken;brk.setAttribute('aria-pressed',broken);show(broken?6:cur)};
+ LK.forEach(([p,e,g])=>$('#ringlist').appendChild(el('li',{},`<b>${e}</b> (${p}): ${g}`)));
+ window.initRing=()=>show(0)})();
+
+/* silence */
+(()=>{const card=$('#silent'),b=$('#ask'),a=$('#ananda');let n=0,t;
+ b.onclick=()=>{clearTimeout(t);
+  if(n===2){n=0;card.classList.remove('quiet');card.innerHTML='<p>…</p>';a.hidden=true;b.textContent='Ask: “Is there a self?”';return}
+  card.innerHTML='<p class="sr">The Buddha is silent.</p>';card.classList.add('quiet');b.disabled=true;
+  t=setTimeout(()=>{b.disabled=false;n++;
+   if(n===1){card.innerHTML='<p><em>He stays silent.</em></p>';b.textContent='Ask: “Then is there no self?”'}
+   else{card.classList.remove('quiet');card.innerHTML='<p><em>Silent again. Vacchagotta gets up and leaves.</em></p>';a.hidden=false;b.textContent='Ask again from the start'}
+   b.focus({preventScroll:true})},3200)}})();
+
+/* dimensions */
+DIM.forEach(([q,a,b,vc,v,l,note],i)=>{
+ const d=el('article',{class:'dim card rv'},`<header><h3>${i+1}. ${q}</h3><span><span class="verdict v-${vc}">${v}</span> {${l}|${l==='V'?'sn':'debate'}}</span></header><div class="seg" role="group" aria-label="View for: ${q.replace(/[“”]/g,'')}"><button type="button" data-s="ag" aria-pressed="false">Sky</button><button type="button" data-s="both" aria-pressed="true">Both</button><button type="button" data-s="bu" aria-pressed="false">Stream</button></div><div class="split" data-s="both"><div class="l"><b class="sky">Ashtavakra</b><br>${a}</div><div class="r"><b class="stream">Buddha</b><br>${b}</div></div>${note?`<p style="margin:12px 0 0"><em>${note}</em></p>`:''}`);
+ $$('.seg button',d).forEach(x=>x.onclick=()=>{$('.split',d).dataset.s=x.dataset.s;$$('.seg button',d).forEach(y=>y.setAttribute('aria-pressed',y===x))});
+ $('#dims').appendChild(d);
+ const short=s=>s.replace(/\s*\[[^\]]+\]/g,'').replace(/\s+([,.;:])/g,'$1');
+ $('#master tbody').appendChild(el('tr',{},`<th scope="row">${q}</th><td>${short(a)}</td><td>${short(b)}</td><td><span class="verdict v-${vc}">${v}</span></td>`))});
+
+/* false friends */
+FF.forEach(([a,b,t,l])=>{const c=el('article',{class:'ff card'},`<button class="head" type="button" aria-expanded="false"><span class="pair"><span>${a}</span><span>${b}</span></span><span class="hint">tap to split</span></button><div data-print hidden><p style="margin:14px 0 0">${t} {${l}|${l==='V'?'sn':'debate'}}</p></div>`);
+ const h=$('.head',c),body=$('[data-print]',c);
+ h.onclick=()=>{const on=body.hidden;body.hidden=!on;c.classList.toggle('on',on);h.setAttribute('aria-expanded',on);$('.hint',c).textContent=on?'tap to close':'tap to split'};
+ $('#ffs').appendChild(c)});
+
+/* debate */
+(()=>{const turns=DEB.map(([side,who,h],i)=>{const t=el('div',{class:`turn card ${side}`,tabindex:-1},`<h3>${i+1}. ${who}</h3>${h}`);t.hidden=i>0;$('#turns').appendChild(t);return t});
+ const nx=$('#next'),all=$('#all');let n=1;
+ const sync=()=>{nx.hidden=all.hidden=n>=turns.length};
+ nx.onclick=()=>{const t=turns[n++];t.hidden=false;sync();t.focus({preventScroll:true});t.scrollIntoView({block:'nearest'})};
+ all.onclick=()=>{turns.forEach(t=>t.hidden=false);n=turns.length;sync();turns[1].focus()}})();
+
+/* scene art: sky above, river below, one object */
+const ART={
+road:'<path d="M0 190L600 190M0 235H600" stroke="var(--ink)" stroke-width="2"/><path d="M20 213H590" stroke="var(--ink)" stroke-dasharray="30 22"/><g fill="none" stroke="var(--ink)" stroke-width="5"><circle cx="300" cy="196" r="24"/><circle cx="390" cy="196" r="24"/><path d="M300 196l30-34h40l20 34M330 162l-12-26h22M352 162l8-40 24 16"/></g><circle cx="362" cy="106" r="13" fill="var(--ink)"/><path d="M200 160h60M185 180h70M215 200h45" stroke="var(--warn)" stroke-width="4"/>',
+phone:'<rect x="250" y="60" width="110" height="190" rx="16" fill="var(--paper2)" stroke="var(--ink)" stroke-width="4"/><path d="M265 95h80M265 110h55" stroke="var(--ink)" stroke-width="4" opacity=".4"/><rect x="265" y="135" width="130" height="50" rx="12" fill="var(--warnbg)" stroke="var(--warn)" stroke-width="3"/><path d="M280 153h95M280 169h60" stroke="var(--warn)" stroke-width="4"/>',
+crop:'<g stroke="var(--ink)" stroke-width="3" fill="none">'+[160,220,280,340,400].map((x,i)=>`<path d="M${x} 245q4-60 ${i%2?30:-26} -78m${i%2?-22:20} 42q${i%2?-18:18}-4 ${i%2?-26:26} 14"/>`).join('')+'</g><path d="M210 70q10-35 55-24q25-30 65-6q45-6 45 30q0 22-30 22H240q-30 0-30-22Z" fill="var(--soft)" opacity=".55"/><path d="M250 108l-8 22M290 108l-8 22M330 108l-8 22M355 108l-8 22" stroke="var(--sky)" stroke-width="3"/>',
+compare:'<g fill="var(--paper2)" stroke="var(--ink)" stroke-width="3"><path d="M350 230V150l55-40 55 40v80Z"/><path d="M160 230v-45l32-24 32 24v45Z"/></g><circle cx="270" cy="188" r="12" fill="var(--ink)"/><path d="M270 200v30M270 208l-14 10M270 208l16-12" stroke="var(--ink)" stroke-width="4"/>',
+clock:'<circle cx="300" cy="145" r="80" fill="var(--paper2)" stroke="var(--ink)" stroke-width="4"/><path d="M300 145V92M300 145l42 22" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/><path d="M200 70q-30 20-34 55M400 70q30 20 34 55" fill="none" stroke="var(--warn)" stroke-width="3" stroke-dasharray="4 8"/>',
+lamp:'<path d="M245 195q55 40 110 0Z" fill="var(--stream)"/><path d="M300 190q-28-30 0-72q28 42 0 72Z" fill="var(--h3)" stroke="var(--stream)" stroke-width="3"/><circle cx="300" cy="150" r="80" fill="var(--h3)" opacity=".2"/>',
+scroll:'<rect x="255" y="55" width="90" height="170" rx="14" fill="var(--paper2)" stroke="var(--ink)" stroke-width="4"/><path d="M270 80h60v34h-60zM270 124h60v34h-60zM270 168h60v34h-60z" fill="var(--skybg)"/><path d="M375 80v110m-12-14l12 16 12-16" fill="none" stroke="var(--warn)" stroke-width="4"/>',
+home:'<path d="M180 220V130l120-75 120 75v90Z" fill="var(--paper2)" stroke="var(--ink)" stroke-width="4"/><g fill="var(--ink)"><circle cx="255" cy="165" r="14"/><circle cx="345" cy="165" r="14"/></g><path d="M233 215q22-45 44 0M323 215q22-45 44 0" fill="var(--ink)"/><path d="M290 150l10 12-8 8 12 12" fill="none" stroke="var(--warn)" stroke-width="4"/>',
+dignity:'<circle cx="300" cy="105" r="22" fill="var(--ink)"/><path d="M262 232q0-100 38-100t38 100Z" fill="var(--ink)"/><g fill="none" stroke="var(--stream)" stroke-width="3"><circle cx="300" cy="145" r="92"/><circle cx="300" cy="145" r="110" stroke-dasharray="3 10"/></g>',
+work:'<circle cx="440" cy="190" r="36" fill="var(--stream)"/><path d="M0 190H600" stroke="var(--ink)" stroke-width="2"/><circle cx="280" cy="125" r="15" fill="var(--ink)"/><path d="M280 142q-8 25 10 45l-12 45M290 187l24 43M278 155l36 20 28-8" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/>'
+};
+const sceneArt=k=>`<rect x="-600" width="1800" height="270" fill="var(--skybg)"/><circle cx="90" cy="62" r="28" fill="var(--h3)"/><path d="M110 85q25-22 55-6q35-14 50 12H95Z" fill="var(--paper2)" opacity=".7"/><path d="M-600 228q75-14 150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0V270H-600Z" fill="var(--streambg)"/>${ART[k]}`;
+
+/* timers */
+const timers=new Set();
+function runner(circle,btn,secs,onTick){let id=null,left=secs;const label=btn.textContent;
+ const fmt=s=>`${s/60|0}:${String(s%60).padStart(2,'0')}`;
+ const paint=ph=>circle.innerHTML=`<span>${ph}<br>${fmt(left)}</span>`;
+ const api={stop(){clearInterval(id);id=null;timers.delete(api);btn.textContent=label;circle.classList.remove('in','out')},reset(){api.stop();left=secs;paint('ready')}};
+ const tick=()=>{const e=secs-left,c=e%10,ph=c<4?'breathe in':'breathe out';circle.classList.toggle('in',c<4);circle.classList.toggle('out',c>=4);paint(ph);onTick&&onTick(e)};
+ btn.onclick=()=>{if(id)return api.stop();timers.forEach(t=>t.stop());if(!left)left=secs;timers.add(api);btn.textContent='Pause';tick();
+  id=setInterval(()=>{left--;if(left<=0){left=0;api.stop();circle.innerHTML='<span>done.<br>well sat.</span>';return}tick()},1000)};
+ paint('ready');return api}
+
+/* scenes */
+const chosen=Math.min(store.get('scene',0),LIFE.length-1);
+LIFE.forEach(([name,art,moment,a,b,prac,secs,trap,fl],i)=>{
+ const pick=el('button',{type:'button','aria-pressed':i===chosen,'aria-controls':'scene'+i},`<b>${name}</b>`);
+ const s=el('article',{class:'scene','id':'scene'+i,tabindex:-1},`<svg viewBox="0 0 600 270" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Illustration: ${name}">${sceneArt(art)}</svg>
+<h4>${name}: the moment</h4><p class="moment">${moment}</p>
+<div class="two"><div class="card ag"><h4 class="sky">The Sky lens</h4><p>${a}</p></div><div class="card bu"><h4 class="stream">The Stream lens</h4><p>${b}</p></div></div>
+<div class="practice card"><div><h4>${secs}-second practice ${fl.includes('P')?'{I|added}':''}</h4><p>${prac}</p><button class="btn solid" type="button">Start ${secs} seconds</button></div><div class="breath" aria-hidden="true"></div></div>
+<div class="trap"><h4>The trap to avoid ${fl.includes('T')?'{I|added}':''}</h4><p>${trap}</p></div>`);
+ s.hidden=i!==chosen;
+ const t=runner($('.breath',s),$('.practice .btn',s),secs);
+ pick.onclick=()=>{timers.forEach(x=>x.stop());$$('#scenes>.scene').forEach(x=>x.hidden=x!==s);$$('#picker button').forEach(x=>x.setAttribute('aria-pressed',x===pick));store.set('scene',i);s.focus({preventScroll:true});s.scrollIntoView({block:'start'})};
+ $('#picker').appendChild(pick);$('#scenes').appendChild(s)});
+
+/* daily practices */
+DAILY.forEach(([cls,title,from,steps,note])=>{
+ const c=el('article',{class:'card '+cls},`<h4>${title}</h4><p><small>${from}</small></p><div class="breath" aria-hidden="true"></div><ol class="steps">${steps.map(s=>`<li>${s}</li>`).join('')}</ol><div class="row noprint"><button class="btn solid" type="button">Begin 5 minutes</button><button class="btn" type="button">Next step, my pace</button></div><p class="sr" aria-live="polite"></p><p style="margin-top:14px"><em>${note}</em></p>`);
+ const li=$$('li',c),ol=$('ol',c),live=$('.sr',c),[go,nx]=$$('.row button',c);let cur=-1;
+ const mark=i=>{if(i===cur)return;cur=i;ol.classList.add('run');li.forEach((x,j)=>x.classList.toggle('now',j===i));live.textContent=steps[i]};
+ runner($('.breath',c),go,300,e=>mark(Math.min(steps.length-1,e/(300/steps.length)|0)));
+ nx.onclick=()=>{timers.forEach(t=>t.stop());mark((cur+1)%steps.length)};
+ $('#daily').appendChild(c)});
+
+/* glossary and sutta links */
+Object.values(G).forEach(([t,d,tr])=>$('#gloss').appendChild(el('div',{},`<dt>${t}</dt><dd>${d} <em>(${tr})</em></dd>`)));
+$('#suttalinks').innerHTML=Object.keys(SUT).map(k=>`<a href="${sutUrl(k)}">${k}</a>`).join(', ');
+
+Object.values(SRC).forEach(([t,u])=>$('#notes').appendChild(el('li',{},t+(u?` <a href="${u}">source</a>`:''))));
+
+/* turn {L|src}, [AG 1.1], [SN 1.1] and ((key|label)) into controls */
+const RX=/\{([VCIU])\|(\w*)\}|\[((?:AG|SN|MN|AN|Ud|Snp|DN|Mv) [^\]]+)\]|\(\((\w+)\|([^)]+(?:\([^)]*\))?)\)\)/g;
+function enrich(root){
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];let n;
+ while(n=w.nextNode())if(/\{[VCIU]\||\[(AG|SN|MN|AN|Ud|Snp|DN|Mv) |\(\(/.test(n.data)&&!n.parentElement.closest('script,style'))nodes.push(n);
+ nodes.forEach(node=>{const s=node.data,f=document.createDocumentFragment();let last=0,m;RX.lastIndex=0;
+  const interactiveParent=node.parentElement.closest('button,a,svg');
+  while(m=RX.exec(s)){f.append(s.slice(last,m.index));last=RX.lastIndex;let b;
+   if(interactiveParent){f.append(m[3]||m[5]||'');continue}
+   if(m[1]){b=el('button',{type:'button',class:'chip '+m[1],'data-chip':m[1],'data-src':m[2],'aria-label':LABEL[m[1]]+': show source'},m[1]==='U'?'unverified':m[1])}
+   else if(m[3]){const k=m[3];if(!(k.startsWith('AG ')?AG[k.slice(3)]:SUT[k])){f.append(k);continue}b=el('button',{type:'button',class:'ref','data-ref':k},k)}
+   else b=el('button',{type:'button',class:'term','data-g':m[4]},m[5]);
+   f.append(b)}
+  f.append(s.slice(last));node.replaceWith(f)})}
+
+/* popover */
+const pop=$('#pop');let opener=null;
+function closePop(back){if(pop.hidden)return;pop.hidden=true;if(back&&opener)opener.focus();if(opener)opener.setAttribute('aria-expanded','false');opener=null}
+function openPop(t){
+ let h;const d=t.dataset;
+ if(d.chip){const s=SRC[d.src];const mean={V:'Checked against a primary text or scholarly source.',C:'Scholars disagree.',I:'Our interpretation or reasoning, not a stated fact.',U:'We could not confirm this.'}[d.chip];
+  h=`<h4 id="poph">${LABEL[d.chip]}</h4><p>${mean}</p>${s?`<p>${s[0]}</p>${s[1]?`<p><a href="${s[1]}" target="_blank" rel="noopener">Open source ↗</a></p>`:''}`:''}`}
+ else if(d.ref){const k=d.ref;
+  if(k.startsWith('AG ')){const v=AG[k.slice(3)];h=`<h4 id="poph">Ashtavakra Gita ${k.slice(3)}</h4><p class="deva" lang="sa">${v[0].replace(/\n/g,'<br>')}</p><p>${v[2]}</p><p><a href="${AGU}" target="_blank" rel="noopener">Sanskrit text ↗</a></p>`}
+  else{const v=SUT[k];h=`<h4 id="poph">${k}</h4><p class="orig" lang="pi">${v[1]}</p><p>${v[2]}</p><p><a href="${sutUrl(k)}" target="_blank" rel="noopener">Read the discourse ↗</a></p>`}}
+ else{const g=G[d.g];h=`<h4 id="poph">${g[0]}</h4><p>${g[1]}</p><p><em>${g[2]}</em></p>`}
+ closePop();opener=t;t.setAttribute('aria-expanded','true');
+ pop.innerHTML=h+'<button type="button" class="x" aria-label="Close">×</button>';pop.hidden=false;
+ const r=t.getBoundingClientRect(),w=pop.offsetWidth,ph=pop.offsetHeight;
+ let x=Math.min(Math.max(12,r.left+r.width/2-w/2),document.documentElement.clientWidth-w-12),y=r.bottom+10;
+ if(y+ph>innerHeight&&r.top-ph-10>60)y=r.top-ph-10;
+ pop.style.left=x+scrollX+'px';pop.style.top=y+scrollY+'px';
+ $('.x',pop).onclick=()=>closePop(true);$('.x',pop).focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-chip],[data-ref],[data-g]');if(t){e.preventDefault();openPop(t)}else if(!pop.contains(e.target))closePop()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePop(true)});
+pop.addEventListener('focusout',e=>{if(e.relatedTarget&&!pop.contains(e.relatedTarget))closePop()});
+addEventListener('resize',()=>closePop());
+
+enrich(document.body);initDelta();initRing();
+
+/* reveal, current chapter, progress, resume */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.rv').forEach(x=>io.observe(x));
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){$('#needle').style.transform='rotate(0deg)';o.disconnect()}},{threshold:.6}).observe($('.meter'));
+const last=store.get('last');
+if(last&&CHAPS.some(c=>c[0]===last)){const r=$('#resume');r.href='#'+last;r.textContent='Continue where you left off: '+CHAPS.find(c=>c[0]===last)[1];r.hidden=false}
+let current='';
+function onScroll(){
+ const max=document.documentElement.scrollHeight-innerHeight;$('#prog').style.transform=`scaleX(${max>0?scrollY/max:0})`;
+ let id='';for(const [c] of CHAPS){if(document.getElementById(c).getBoundingClientRect().top<innerHeight*.4)id=c}
+ if(id!==current){current=id;$$('#nav a').forEach(a=>{const on=a.hash==='#'+id;on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(on){const n=$('nav');n.scrollTo({left:a.offsetLeft-n.offsetLeft-n.clientWidth/2+a.offsetWidth/2})}});if(id)store.set('last',id)}
+ const m=$('#meeting').getBoundingClientRect();if(m.top<innerHeight&&m.bottom>0)odo()}
+let tick=false;addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;onScroll()})}},{passive:true});onScroll();
+
+/* print: open everything */
+let opened=[];
+addEventListener('beforeprint',()=>{closePop();opened=$$('details:not([open])');opened.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>opened.forEach(d=>d.open=false));
+
+/* hero: drifting clouds that leave no mark, a river of arising and passing points */
+(()=>{const c=$('#hero'),x=c.getContext('2d');if(!x)return;let W,H,raf=0,seen=true,drops=[],clouds=[];
+ const rnd=Math.random;
+ const puff=document.createElement('canvas');puff.width=puff.height=128;{const p=puff.getContext('2d'),g=p.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,255,255,.13)');g.addColorStop(1,'rgba(255,255,255,0)');p.fillStyle=g;p.fillRect(0,0,128,128)}
+ function size(){const d=Math.min(devicePixelRatio||1,1.25);W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+  drops=Array.from({length:Math.min(110,W/9|0)},()=>({x:rnd()*W,y:rnd(),v:.25+rnd()*.7,life:rnd(),r:rnd()*2+.6}));
+  clouds=Array.from({length:6},(_,i)=>({x:rnd()*W,y:H*(.07+i*.085),r:90+rnd()*140,v:.04+rnd()*.07}));draw(0)}
+ function draw(t){x.clearRect(0,0,W,H);
+  clouds.forEach(k=>x.drawImage(puff,k.x-k.r*1.9,k.y-k.r*.34,k.r*3.8,k.r*.68));
+  const top=H*.662,dep=H-top;
+  x.lineWidth=1.2;for(let i=0;i<9;i++){const y=top+dep*(i+.5)/9;x.strokeStyle=`rgba(255,226,180,${.28-i*.022})`;x.beginPath();for(let px=0;px<=W+32;px+=32){const yy=y+Math.sin(px/(70+i*14)+t/(1400+i*170)+i)*(3+i);px?x.lineTo(px,yy):x.moveTo(px,yy)}x.stroke()}
+  drops.forEach(p=>{x.fillStyle=`rgba(255,214,150,${Math.sin(p.life*Math.PI)*.85})`;x.beginPath();x.arc(p.x,top+8+p.y*(dep-12),p.r,0,7);x.fill()})}
+ let prev=0;
+ function loop(t){raf=requestAnimationFrame(loop);if(t-prev<32)return;const k2=Math.min((t-prev)/16.7,3);prev=t;clouds.forEach(k=>{k.x+=k.v*k2;if(k.x-k.r*2>W)k.x=-k.r*2});
+  drops.forEach(p=>{p.x+=p.v*k2;p.life+=.0035*k2;if(p.life>1||p.x>W){p.life=0;p.x=rnd()*W;p.y=rnd()}});draw(t)}
+ function run(){cancelAnimationFrame(raf);if(seen&&!still.matches)raf=requestAnimationFrame(loop);else draw(0)}
+ size();addEventListener('resize',()=>{if(c.clientWidth!==W){size()}});
+ new IntersectionObserver(e=>{seen=e[0].isIntersecting;run()}).observe(c);still.addEventListener('change',run)})();
+</script>
+</body>
+</html>
