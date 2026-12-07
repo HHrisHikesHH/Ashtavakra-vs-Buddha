@@ -55,4 +55,5 @@ Still marked **unverified** on the page, each with a reason and how to check:
 1. Brockington's dates in *The Sanskrit Epics* (1998).
 2. The list of Buddhist terms in Kārikā chapter 4, from King (1995).
 3. Harvey's reading of DN 11 / MN 49.
-4. The "Bhattacharya" view on *dhuva* and *nitya*. **The brief's claim may be wrong:** Kamaleswar Bhattacharya argued that the Buddha did not deny the Upanishadic ātman. Please check or remove it.
+
+Removed at the owner's request: the brief's claim that "Bhattacharya" distinguishes Buddhist *dhuva* from Vedāntic *nitya*. It could not be confirmed, and Kamaleswar Bhattacharya argued nearly the opposite. The card now only says the question is disputed.
